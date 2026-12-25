@@ -1,0 +1,470 @@
+{
+  "slug": "pod-and-direct-mail-print-pricing-2026",
+  "title": "Print-on-Demand & Direct Mail API Pricing Breakdown (2026)",
+  "subtitle": "Evaluate Printful Growth, Printify Premium, OrderMyGear one-time stores, PrintAura pay-per-order, and Lob postcard postage tiers.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "InkBroadbill catalogs publicly visible software prices and open-source licenses for print-shop budgeting only. Nothing here constitutes artwork copyright or trademark clearance, ink/chemical SDS safety compliance, OSHA certification, or sales-tax filing advice. Confirm user tiers, transaction fees, and onboarding fees directly with vendors.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Two Different Cost Structures Under One Category",
+      "paragraphs": [
+        "Across InkBroadbill's 165 verified catalog entries, the pod-fulfillment category holds 36 products—the second-largest group after web-to-print (39 entries) and ahead of screen-embroidery (32), sign-wideformat (32), and print-mis (26). Out of the 14 verified 2026 USD rate cards that feed the InkBroadbill calculator (11 commercial SaaS and 3 freemium plans across 30 modeled plans), all three freemium listings sit inside pod-fulfillment: Printful, Printify, and Lob Print & Mail.",
+        "Although buyers group apparel print-on-demand (POD) and automated direct mail APIs together because both sell zero-dollar entry tiers paired with per-item production fees, their budgeting math works differently. On Printful and Printify, paid subscriptions buy percentage discounts off catalog production costs and higher store limits. On Lob Print & Mail, paid subscriptions unlock extra team seats and lower per-postcard postage and print starting rates.",
+        "Alongside those three modeled freemium tiers, three additional quote-based products matter to apparel decorators and online merch sellers evaluating alternatives: OrderMyGear (one-time online store licenses starting at $499, with $2,499 and $2,999 unlimited store packages), InkSoft (whose public pricing redirects to OrderMyGear packages), and PrintAura ($0/mo platform fee with pay-per-order blank garment and printing rates). Because their final totals depend on payment fees, negotiated store bundles, or blank garment catalogs, InkBroadbill treats them as quote-model references rather than monthly SaaS rate cards.",
+        "Use this guide to compare verified 2026 published prices, identify exact monthly spend and postcard volume breakeven points, and decide when a subscription discount beats a $0/mo pay-as-you-go plan."
+      ],
+      "bullets": [
+        "Printful Growth ($24.99/mo) unlocks up to 33% product discounts and waives the subscription fee once a store reaches $12K/yr in sales.",
+        "Printify Premium ($24.99/mo billed annually at $299/yr, or $39/mo billed monthly) raises store caps from 5 to 10 stores and offers up to 20% off catalog pricing.",
+        "Lob Startup ($260/mo) overtakes Lob Developer ($0/mo) at exactly 1,000 postcards per month using published starting rates ($0.909 vs $0.649).",
+        "Lob Growth ($550/mo) overtakes Lob Startup ($260/mo) at 9,667 postcards per month ($0.649 vs $0.619), saving $0.030 on each card above that threshold.",
+        "OrderMyGear, InkSoft, and PrintAura remain quote-driven options suited to pop-up group stores or zero-monthly-fee blank fulfillment."
+      ]
+    },
+    {
+      "heading": "Verified 2026 Pricing Overview: Modeled Freemium Plans vs Quote References",
+      "paragraphs": [
+        "The table below consolidates every verified 2026 price point recorded for the six products analyzed in this guide. All dollar amounts come directly from vendor pricing pages verified on 2026-12-25. Where a vendor offers discounts described as 'up to' a percentage or postcards described as 'from' a starting rate, your realized unit cost will vary with garment blank, print placement, mail class, and volume tier.",
+        "Notice the clean structural split: Printful, Printify, and Lob publish self-serve freemium ladders that plug directly into monthly budget forecasts, while OrderMyGear, InkSoft, and PrintAura require direct quoting to establish final store fees, payment processing charges, or SKU-level blank garment sheets."
+      ],
+      "table": {
+        "headers": [
+          "Product",
+          "Model Type",
+          "Free / Entry Tier",
+          "Paid / License Tiers (USD)",
+          "Included Quota or Discount",
+          "Budgeting Note"
+        ],
+        "rows": [
+          [
+            "Printful",
+            "Freemium (Modeled)",
+            "Free $0/mo (635 products)",
+            "Growth $24.99/mo ($299.88/yr before waiver)",
+            "Up to 33% product discount; free at $12K/yr sales",
+            "Check actual discount by SKU; waiver tracks annual sales."
+          ],
+          [
+            "Printify",
+            "Freemium (Modeled)",
+            "Free $0/mo (5 stores)",
+            "Premium $24.99/mo annual ($299/yr) or $39/mo monthly",
+            "10 stores; up to 20% off catalog",
+            "Annual billing saves $169/yr vs 12 months at $39/mo."
+          ],
+          [
+            "Lob Print & Mail",
+            "Freemium (Modeled)",
+            "Developer $0/mo (1 user, postcards from $0.909)",
+            "Startup $260/mo (3 users, from $0.649); Growth $550/mo (5 users, from $0.619)",
+            "Extra team users plus lower starting postcard rates",
+            "Verify exact mail piece size, color, and postage class."
+          ],
+          [
+            "OrderMyGear",
+            "Quote Reference",
+            "No $0/mo SaaS tier published",
+            "One-time online store licenses from $499 ($2,499 / $2,999 unlimited)",
+            "Pop-up and company merch stores for decorators and distributors",
+            "Add payment and store fees; confirm bundle terms via sales."
+          ],
+          [
+            "InkSoft",
+            "Quote Reference",
+            "No standalone public tier listed",
+            "Public pricing redirects to OrderMyGear packages",
+            "Online store, artwork approval, and production tools",
+            "Request a direct quote for bundled licensing."
+          ],
+          [
+            "PrintAura",
+            "Quote Reference",
+            "$0/mo platform fee",
+            "Pay-per-order blank garment plus printing rates",
+            "Apparel POD fulfillment without recurring seat fee",
+            "Request catalog sheet for exact blank and decoration costs."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Printful Growth Deep Dive: Product Discounts and the $12K/yr Fee Waiver",
+      "paragraphs": [
+        "Printful offers a Free plan at $0/mo covering 635 products, allowing new shops and side-project sellers to test designs, publish listings, and fulfill initial orders without carrying a recurring software bill. Once order flow becomes steady, sellers evaluate Printful Growth at $24.99/mo ($299.88 over 12 full paid months).",
+        "The headline feature of Printful Growth is a two-part economic trigger. First, the plan provides up to a 33% product discount relative to standard catalog prices. Second, the $24.99/mo fee becomes free once a store reaches $12K/yr in sales (an average of $1,000/mo). That design rewards established storefronts twice: growing brands keep the lower catalog price while eliminating the fixed subscription cost.",
+        "For early-stage brands still below $12K/yr in sales, breakeven depends entirely on the realized average discount across the actual garments and print methods sold—not on the 'up to 33%' ceiling. At the full 33% discount, a shop offsets $24.99/mo with just $75.73/mo in undiscounted catalog spend. If the store sells lower-discount blanks averaging 20% off, breakeven moves up to $124.95/mo. At a conservative 10% average discount, the shop needs $249.90/mo in undiscounted product cost to break even on the subscription.",
+        "Remember to separate retail sales from base catalog cost when checking both thresholds. A brand pricing shirts with a healthy retail markup might cross $1,000/mo in retail revenue ($12K/yr, triggering the fee waiver) while spending far less than $1,000/mo in undiscounted catalog fees. In that case, staying on Growth delivers immediate margin upside as soon as base spend passes the discount breakeven—or becomes strictly free once annual sales clear $12K."
+      ],
+      "bullets": [
+        "Monthly Growth fee if paid all 12 months: $24.99 × 12 = $299.88/yr.",
+        "Annual sales threshold for $0/mo fee waiver: $12,000/yr ($1,000/mo average).",
+        "At 33% realized discount, $24.99 ÷ 0.33 = $75.73/mo undiscounted catalog spend breaks even.",
+        "At 20% realized discount, $24.99 ÷ 0.20 = $124.95/mo undiscounted catalog spend breaks even.",
+        "At 10% realized discount, $24.99 ÷ 0.10 = $249.90/mo undiscounted catalog spend breaks even."
+      ]
+    },
+    {
+      "heading": "Printify Premium Deep Dive: Annual vs Monthly Breakeven Math",
+      "paragraphs": [
+        "Printify structures its free tier around storefront capacity rather than SKU count: Free costs $0/mo and supports up to 5 stores. Upgrading to Printify Premium expands capacity to 10 stores and applies up to 20% off catalog pricing. Crucially, Printify publishes a wide gap between annual and monthly billing: $24.99/mo when billed annually ($299/yr total, or $24.92/mo effective after vendor rounding of $299 ÷ 12) versus $39/mo billed month-to-month ($468/yr across 12 months).",
+        "Choosing annual billing cuts the fixed subscription cost by $169/yr ($468 − $299), or 36.1% relative to paying $39 every month. Because both billing cycles grant the same 'up to 20% off catalog' benefit and 10-store cap, monthly billing only makes sense for seasonal merch drops running one to three months—or for new sellers testing whether actual SKU discounts justify committing for a year.",
+        "At the maximum 20% catalog discount, annual Printify Premium breaks even at $1,495.00/yr ($299 ÷ 0.20) in undiscounted catalog spend, which equals $124.58/mo (or $124.95/mo using the rounded $24.99/mo headline figure). Monthly Printify Premium at $39/mo requires $195.00/mo ($39 ÷ 0.20) in undiscounted catalog spend to break even at 20% off. Because 'up to 20%' is a ceiling rather than a flat rate across all print providers, the sensitivity table below models 10%, 15%, and 20% average discounts for both Printify and Printful."
+      ],
+      "table": {
+        "headers": [
+          "Plan & Billing Cycle",
+          "Fixed Cost (USD)",
+          "Breakeven @ 10% Avg Discount",
+          "Breakeven @ 15% Avg Discount",
+          "Breakeven @ 20% Avg Discount",
+          "Breakeven @ 33% Max (Printful)"
+        ],
+        "rows": [
+          [
+            "Printful Growth (Monthly)",
+            "$24.99/mo ($299.88/yr)",
+            "$249.90/mo",
+            "$166.60/mo",
+            "$124.95/mo",
+            "$75.73/mo"
+          ],
+          [
+            "Printify Premium (Annual, $299/yr)",
+            "$299/yr ($24.92/mo eff.)",
+            "$249.17/mo ($2,990/yr)",
+            "$166.11/mo ($1,993/yr)",
+            "$124.58/mo ($1,495/yr)",
+            "N/A (20% max)"
+          ],
+          [
+            "Printify Premium (Annual headline)",
+            "$24.99/mo",
+            "$249.90/mo",
+            "$166.60/mo",
+            "$124.95/mo",
+            "N/A (20% max)"
+          ],
+          [
+            "Printify Premium (Monthly)",
+            "$39.00/mo ($468/yr)",
+            "$390.00/mo",
+            "$260.00/mo",
+            "$195.00/mo",
+            "N/A (20% max)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Printify Net Monthly Cost Across Spend Levels (Assuming Max 20% Discount)",
+      "paragraphs": [
+        "Once a shop clears the breakeven point, every additional dollar of discounted base spend widens the monthly net savings. The table below illustrates total monthly outflow (subscription plus discounted catalog spend) if a store realizes the full 20% catalog discount. Use it as an upper-bound savings reference and downgrade your expectation proportionally if your chosen print providers yield closer to 10%–15%.",
+        "Notice how small the gap is between Free and Premium near $125–$195/mo, and how rapidly savings compound past $1,000/mo. At $2,000/mo in undiscounted catalog cost, annual Printify Premium ($299/yr, $24.92/mo effective) cuts monthly cost by $375.08 compared to Free—saving more than $4,500 per year while also unlocking 5 additional storefronts. Even paying $39/mo monthly saves $361.00/mo at that spend tier."
+      ],
+      "table": {
+        "headers": [
+          "Monthly Undiscounted Spend",
+          "Printify Free ($0/mo)",
+          "Premium Annual ($24.99/mo)",
+          "Annual Savings vs Free",
+          "Premium Monthly ($39/mo)",
+          "Monthly Plan Savings vs Free"
+        ],
+        "rows": [
+          [
+            "$100.00",
+            "$100.00",
+            "$104.99",
+            "-$4.99 (loss)",
+            "$119.00",
+            "-$19.00 (loss)"
+          ],
+          [
+            "$125.00",
+            "$125.00",
+            "$124.99",
+            "$0.01",
+            "$139.00",
+            "-$14.00 (loss)"
+          ],
+          [
+            "$195.00",
+            "$195.00",
+            "$180.99",
+            "$14.01",
+            "$195.00",
+            "$0.00 (exact tie)"
+          ],
+          [
+            "$250.00",
+            "$250.00",
+            "$224.99",
+            "$25.01",
+            "$239.00",
+            "$11.00"
+          ],
+          [
+            "$500.00",
+            "$500.00",
+            "$424.99",
+            "$75.01",
+            "$439.00",
+            "$61.00"
+          ],
+          [
+            "$1,000.00",
+            "$1,000.00",
+            "$824.99",
+            "$175.01",
+            "$839.00",
+            "$161.00"
+          ],
+          [
+            "$2,000.00",
+            "$2,000.00",
+            "$1,624.99",
+            "$375.01",
+            "$1,639.00",
+            "$361.00"
+          ],
+          [
+            "$5,000.00",
+            "$5,000.00",
+            "$4,024.99",
+            "$975.01",
+            "$4,039.00",
+            "$961.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Lob Print & Mail API: Exact Postcard Breakeven Analysis",
+      "paragraphs": [
+        "Lob Print & Mail operates on a very different economic lever than apparel POD. Instead of percentage discounts on varied garments, Lob pairs fixed monthly platform fees and team user seats with lower starting per-piece postcard pricing. On 2026-12-25 verified pricing, Developer costs $0/mo (1 user, postcards from $0.909), Startup costs $260/mo (3 users, postcards from $0.649), and Growth costs $550/mo (5 users, postcards from $0.619).",
+        "Because each tier has a transparent linear slope when using starting postcard rates, the exact crossover volumes are clean and decisive. Moving from Developer ($0.909/card) to Startup ($0.649/card) lowers per-card cost by $0.260. Dividing the $260/mo platform fee by $0.260 yields an exact breakeven of 1,000 postcards per month—both plans cost exactly $909.00/mo at 1,000 cards. Above 1,000 cards, Startup wins immediately, even if your team only needs one user seat.",
+        "Moving from Startup ($260/mo, $0.649/card) to Growth ($550/mo, $0.619/card) adds $290/mo in fixed subscription fee while trimming unit cost by $0.030 per card. Dividing $290 by $0.030 produces 9,666.67 cards per month. At 9,666 cards, Startup totals $6,533.23 versus $6,533.25 on Growth ($0.02 cheaper on Startup). At 9,667 cards, Growth totals $6,533.87 versus $6,533.88 on Startup ($0.01 cheaper on Growth). Note that if someone compared Developer directly against Growth ($550 ÷ $0.290 = 1,896.55 cards, crossover at 1,897), Growth would look cheaper than Developer—but Startup is strictly cheaper than both tiers everywhere between 1,001 and 9,666 postcards per month.",
+        "Also factor in non-volume triggers. If a small marketing ops team sends 700 postcards per month but requires 3 user accounts instead of 1, Startup provides those 2 extra seats for an effective premium of $78.00/mo over pure Developer spend ($260 − 700 × $0.260 = $78.00). Likewise, sending 6,000 cards on Growth only costs $110.00/mo more than Startup if you need 5 team seats rather than 3."
+      ],
+      "table": {
+        "headers": [
+          "Postcards / Month",
+          "Developer ($0 + $0.909)",
+          "Startup ($260 + $0.649)",
+          "Growth ($550 + $0.619)",
+          "Lowest-Cost Tier",
+          "Savings vs Developer"
+        ],
+        "rows": [
+          [
+            "500",
+            "$454.50",
+            "$584.50",
+            "$859.50",
+            "Developer",
+            "$0.00 (baseline)"
+          ],
+          [
+            "1,000",
+            "$909.00",
+            "$909.00",
+            "$1,169.00",
+            "Tie (Dev / Startup)",
+            "$0.00 (breakeven)"
+          ],
+          [
+            "1,500",
+            "$1,363.50",
+            "$1,233.50",
+            "$1,478.50",
+            "Startup",
+            "$130.00/mo (9.5%)"
+          ],
+          [
+            "1,897",
+            "$1,724.37",
+            "$1,491.15",
+            "$1,724.24",
+            "Startup",
+            "$233.22/mo (13.5%)"
+          ],
+          [
+            "2,500",
+            "$2,272.50",
+            "$1,882.50",
+            "$2,097.50",
+            "Startup",
+            "$390.00/mo (17.2%)"
+          ],
+          [
+            "5,000",
+            "$4,545.00",
+            "$3,505.00",
+            "$3,645.00",
+            "Startup",
+            "$1,040.00/mo (22.9%)"
+          ],
+          [
+            "9,666",
+            "$8,786.39",
+            "$6,533.23",
+            "$6,533.25",
+            "Startup",
+            "$2,253.16/mo (25.6%)"
+          ],
+          [
+            "9,667",
+            "$8,787.30",
+            "$6,533.88",
+            "$6,533.87",
+            "Growth",
+            "$2,253.43/mo (25.6%)"
+          ],
+          [
+            "10,000",
+            "$9,090.00",
+            "$6,750.00",
+            "$6,740.00",
+            "Growth",
+            "$2,350.00/mo (25.9%)"
+          ],
+          [
+            "25,000",
+            "$22,725.00",
+            "$16,485.00",
+            "$16,025.00",
+            "Growth",
+            "$6,700.00/mo (29.5%)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Special Quote-Model Alternatives: OrderMyGear, InkSoft, and PrintAura",
+      "paragraphs": [
+        "Not every apparel decorator or merch program fits a monthly SaaS subscription. Three prominent tools in InkBroadbill's catalog follow non-monthly pricing models that require buyers to compare upfront store licensing or SKU sheets against recurring subscriptions.",
+        "OrderMyGear serves decorators and promotional distributors running online pop-up and company merch stores. Rather than billing a small monthly SaaS fee per staff user, its published model centers on one-time online store licenses starting at $499, with unlimited store packages at $2,499 and $2,999, plus payment and store fees. Contact sales directly for full quoting on payment processing percentages, store fee schedules, and package boundaries before comparing annualized total cost against flat monthly decorator suites.",
+        "InkSoft covers online stores, artwork approval, and production tools for apparel decorators. As of 2026-12-25, InkSoft's public pricing page redirects directly to OrderMyGear packages. Buyers evaluating InkSoft should therefore request a direct quote covering bundled licensing, onboarding fees, and store transaction charges rather than assuming legacy standalone pricing still applies.",
+        "PrintAura takes the opposite path for apparel POD fulfillment: a $0/mo platform fee combined with pay-per-order blank garment and printing rates. That makes it a straightforward baseline for shops that want zero fixed software commitment and prefer evaluating raw landed garment cost (blank plus print) directly against Printful Free or Printify Free before committing to any paid subscription."
+      ],
+      "table": {
+        "headers": [
+          "Vendor / Option",
+          "Best-Fit Buyer",
+          "Upfront / Fixed Fee",
+          "Variable Cost Component",
+          "What to Confirm Before Signing"
+        ],
+        "rows": [
+          [
+            "OrderMyGear",
+            "Decorators and distributors launching pop-up or company stores",
+            "One-time licenses from $499 ($2,499 / $2,999 unlimited)",
+            "Payment fees and store fees",
+            "Contract duration for unlimited tiers, payment rates, renewal terms"
+          ],
+          [
+            "InkSoft",
+            "Apparel decorators needing stores plus art approval and production tools",
+            "Quote required (redirects to OrderMyGear packages)",
+            "Bundled package, store, and payment fees",
+            "Exact modules included in bundle, onboarding fees, migration support"
+          ],
+          [
+            "PrintAura",
+            "Apparel sellers preferring zero monthly platform commitment",
+            "$0/mo platform fee",
+            "Pay-per-order blank garment + printing rates",
+            "Current catalog blank sheet, placement fees, shipping rates"
+          ],
+          [
+            "Printful / Printify",
+            "E-commerce sellers scaling across multi-SKU catalogs and stores",
+            "$0/mo free; $24.99–$39/mo paid upgrades",
+            "Catalog item cost minus tier discount",
+            "Actual discount on top-selling SKUs, store count, fulfillment SLA"
+          ],
+          [
+            "Lob Print & Mail",
+            "Marketing ops and engineering teams automating direct mail via API",
+            "$0 / $260 / $550 per month",
+            "Per-piece postcard/mail print and postage rate",
+            "Piece size, color, delivery SLA, mail class vs starting postcard rate"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Practical Budgeting Checklist Before Upgrading",
+      "paragraphs": [
+        "Before clicking upgrade on a POD discount tier or direct mail API plan, pull 90 days of actual order history or campaign estimates and run your own blended rate check. Vendor pricing headlines highlight ceiling discounts ('up to 33%', 'up to 20%') and entry postcard rates ('from $0.909', 'from $0.649', 'from $0.619'), which are accurate planning anchors—not guaranteed averages for every SKU or mail format.",
+        "Keep a clear separation between software/fulfillment budgets and legal or compliance responsibilities. Pricing directories and unit-cost calculators never replace artwork copyright verification, trademark clearance, safety data sheet (SDS) compliance for physical printing shops, OSHA safety reviews, or sales-tax nexus filing."
+      ],
+      "bullets": [
+        "Calculate your weighted average discount on the exact 5–10 blank garments that drive 80% of order volume before committing to Printify annual ($299/yr) or Printful Growth ($24.99/mo).",
+        "Track Printful retail sales separately from catalog spend: crossing $12K/yr in sales turns Growth's $24.99/mo fee into $0/mo.",
+        "Audit Printify store count early: running 6–10 storefronts forces an upgrade from Free (5 stores) to Premium (10 stores) regardless of discount math.",
+        "For Lob campaigns, verify whether you hit 1,000 cards/mo every month or only in seasonal bursts before moving from Developer ($0/mo) to Startup ($260/mo).",
+        "Request written fee sheets from OrderMyGear/InkSoft covering payment and store fees, and request PrintAura's current blank garment sheet to compare total landed cost side by side.",
+        "Note on directory coverage: InkBroadbill's calculator covers 30 modeled plans across 14 verified 2026 rate cards. Three platforms in the wider print market (frappe/erpnext, plus two commercial shop systems dropped during media capture due to missing/blocked homepage previews) are excluded from InkBroadbill catalog cards and pricing tables."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At what monthly spend does Printify Premium pay for itself?",
+      "a": "Assuming you achieve the full 20% catalog discount, annual Printify Premium ($299/yr, or $24.92/mo effective) breaks even at $1,495/yr ($124.58/mo) in undiscounted catalog spend—or $124.95/mo using the rounded $24.99/mo headline figure. Month-to-month Premium ($39/mo) breaks even at $195.00/mo at 20% off. If your actual SKU discount averages 10%, breakeven doubles to roughly $249.17–$249.90/mo (annual) or $390.00/mo (monthly)."
+    },
+    {
+      "q": "How does Printful Growth's $12K/yr sales waiver actually work?",
+      "a": "Printful Growth costs $24.99/mo ($299.88 over 12 full paid months) and includes up to 33% off products. Once your store hits $12K/yr in sales, Printful waives the $24.99/mo subscription fee so Growth becomes free. Before hitting $12K/yr, you break even on the $24.99/mo fee at $75.73/mo in undiscounted product spend at the maximum 33% discount, or $124.95/mo at a 20% average discount."
+    },
+    {
+      "q": "Why does Lob Startup beat Developer at exactly 1,001 postcards per month?",
+      "a": "Using published 2026 starting postcard rates, Developer is $0/mo + $0.909/card and Startup is $260/mo + $0.649/card. Startup saves $0.260 per card. At 1,000 cards, both plans total exactly $909.00/mo. At 1,001 cards, Developer costs $909.91 while Startup costs $909.65. Startup also expands team access from 1 user to 3 users."
+    },
+    {
+      "q": "When should a team upgrade from Lob Startup ($260/mo) to Growth ($550/mo)?",
+      "a": "Purely on postcard starting rates ($0.649 vs $0.619), Growth charges $290/mo more in fixed fee to save $0.030 per card. The mathematical crossover is 9,666.67 cards/mo: Startup is cheaper through 9,666 cards ($6,533.23 vs $6,533.25), and Growth wins starting at 9,667 cards ($6,533.87 vs $6,533.88). Growth can also make sense below 9,667 cards if your team needs 5 user seats instead of 3."
+    },
+    {
+      "q": "Is OrderMyGear or InkSoft priced like a monthly SaaS subscription?",
+      "a": "No. OrderMyGear publishes one-time online store licenses starting at $499 ($2,499 and $2,999 unlimited packages), plus payment and store fees—making it a quote-model purchase rather than a per-seat monthly SaaS plan. InkSoft's public pricing page redirects directly to OrderMyGear packages, so decorators evaluating InkSoft should request a direct bundled quote from sales."
+    },
+    {
+      "q": "How does PrintAura compare to Printful Free and Printify Free?",
+      "a": "All three charge $0/mo to start, so your comparison comes down to SKU-level landed cost (blank garment plus printing plus shipping) and catalog breadth. PrintAura charges pay-per-order blank garment and printing rates without offering a recurring percentage-discount subscription in InkBroadbill's verified rate cards, so request PrintAura's current catalog sheet to benchmark exact garments."
+    },
+    {
+      "q": "Are all pricing figures guaranteed final vendor quotes?",
+      "a": "No. All values reflect publicly visible 2026 USD pricing verified on 2026-12-25 for budgeting reference only. Confirm exact product discounts, postage classes, payment processing fees, onboarding charges, and applicable sales taxes directly with each vendor—and handle artwork copyright/trademark clearance independently."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Printful Official Pricing",
+      "url": "https://www.printful.com/pricing"
+    },
+    {
+      "label": "Printify Official Pricing",
+      "url": "https://printify.com/pricing/"
+    },
+    {
+      "label": "Lob Print & Mail Official Pricing",
+      "url": "https://www.lob.com/pricing"
+    },
+    {
+      "label": "OrderMyGear Official Pricing (includes InkSoft redirect)",
+      "url": "https://www.ordermygear.com/pricing/"
+    },
+    {
+      "label": "PrintAura Official Pricing",
+      "url": "https://printaura.com/pricing/"
+    },
+    {
+      "label": "InkBroadbill 2026 Print Software Pricing Directory",
+      "url": "https://inkbroadbill.windseed.app"
+    }
+  ]
+}

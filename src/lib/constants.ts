@@ -1,0 +1,11 @@
+export const PRODUCT_ID = "ink-broadbill-dir";
+export const BRAND_NAME = "InkBroadbill";
+export const BRAND_MONOGRAM = "IB";
+export const PROD_HOST = "inkbroadbill.windseed.app";
+export const PROD_ORIGIN = `https://${PROD_HOST}`;
+export const WINDSEED_ORIGIN = "https://windseed.app";
+export const VERIFIED_DATE = "2026-12-25";
+export const PRO_PRICE_USD = 12;
+export const FEATURED_PRICE_USD = 29;
+export const DEFAULT_USERS = 4;
+export const DEFAULT_JOBS = 150;

@@ -1,0 +1,533 @@
+{
+  "slug": "open-source-print-cad-pdf-and-erp-audit-2026",
+  "title": "2026 Open-Source Print, CAD, PDF & Shop ERP License Audit",
+  "subtitle": "Audit 16 active clean-SPDX GitHub repositories totaling 199,263 stars alongside 4 excluded repos lacking unambiguous SPDX licenses.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "InkBroadbill catalogs publicly visible software prices and open-source licenses for print-shop budgeting only. Nothing here constitutes artwork copyright or trademark clearance, ink/chemical SDS safety compliance, OSHA certification, or sales-tax filing advice. Confirm user tiers, transaction fees, and onboarding fees directly with vendors.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Why Clean SPDX Verification Drives This Catalog",
+      "paragraphs": [
+        "Open-source print-shop software carries zero subscription fees, yet it introduces a different budgeting risk: unclear license terms and abandoned repositories. Across InkBroadbill's 165 verified directory items (39 web-to-print, 36 pod-fulfillment, 32 screen-embroidery, 32 sign-wideformat, and 26 print-mis), 16 catalog entries are open-source repositories that passed both activity checks and clean-SPDX license verification as of 2026-12-25.",
+        "Together, those 16 surviving active clean-SPDX repositories account for exactly 199,263 GitHub stars with 0 archived projects. Twelve repositories (151,025 stars, or 75.79% of catalog stars) carry permissive MIT or Apache-2.0 licenses. Four repositories (48,238 stars, or 24.21%) carry copyleft licenses: LGPL-2.1, GPL-2.0, GPL-3.0, or AGPL-3.0.",
+        "Just as important is what we intentionally kept out. Four high-profile open-source projects—totaling 161,895 GitHub stars—were excluded from the InkBroadbill catalog because their GitHub SPDX metadata reports NOASSERTION or NONE. In addition, frappe/erpnext (erpnext-print) was skipped during media capture due to a missing or blocked homepage preview. Both groups are documented transparently below so technical buyers can make informed self-hosting decisions instead of assuming popular repos were overlooked."
+      ],
+      "bullets": [
+        "Surviving clean-SPDX catalog total: 16 repositories, 199,263 GitHub stars, 0 archived.",
+        "Permissive licenses dominate: 8 MIT (107,514 stars) + 4 Apache-2.0 (43,511 stars) = 151,025 stars (75.79%).",
+        "Copyleft licenses require extra review: 1 LGPL-2.1 (36,927), 1 GPL-2.0 (9,090), 1 AGPL-3.0 (1,894), 1 GPL-3.0 (327).",
+        "Excluded audit table: 4 repos totaling 161,895 stars due to NOASSERTION or NONE SPDX license metadata.",
+        "Media-capture skip: frappe/erpnext (erpnext-print) was omitted from the catalog after homepage preview capture failed or was blocked."
+      ]
+    },
+    {
+      "heading": "Complete Audit of All 16 Surviving Active Clean-SPDX Repositories",
+      "paragraphs": [
+        "The master audit table below lists every single open-source repository included in InkBroadbill's live catalog, ordered by GitHub star count. Star counts, exact SPDX identifiers, pushedAt timestamps, and archived flags reflect metadata verified on 2026-12-25. Every repository listed here is active (archived=False) and exposes a standard, machine-readable SPDX license identifier.",
+        "Activity recency is unusually strong across this cohort: 13 of the 16 repositories pushed code in December 2026 alone, while the oldest push in the entire list (Print.js, pushedAt=2026-07-24) is still within roughly five months of the audit date. That matters for print shops and developers avoiding unmaintained dependencies."
+      ],
+      "table": {
+        "headers": [
+          "Project (Slug)",
+          "GitHub Repository",
+          "SPDX License",
+          "Stars",
+          "Last Pushed (pushedAt)",
+          "Archived",
+          "Official GitHub URL"
+        ],
+        "rows": [
+          [
+            "FreeCAD (freecad)",
+            "FreeCAD/FreeCAD",
+            "LGPL-2.1",
+            "36,927",
+            "2026-12-24",
+            "False",
+            "https://github.com/FreeCAD/FreeCAD"
+          ],
+          [
+            "sharp (sharp-img)",
+            "lovell/sharp",
+            "Apache-2.0",
+            "32,961",
+            "2026-12-22",
+            "False",
+            "https://github.com/lovell/sharp"
+          ],
+          [
+            "Fabric.js (fabric-js)",
+            "fabricjs/fabric.js",
+            "MIT",
+            "31,603",
+            "2026-12-23",
+            "False",
+            "https://github.com/fabricjs/fabric.js"
+          ],
+          [
+            "SVGO (svgo)",
+            "svg/svgo",
+            "MIT",
+            "22,888",
+            "2026-12-06",
+            "False",
+            "https://github.com/svg/svgo"
+          ],
+          [
+            "react-pdf (react-pdf)",
+            "diegomura/react-pdf",
+            "MIT",
+            "16,875",
+            "2026-12-24",
+            "False",
+            "https://github.com/diegomura/react-pdf"
+          ],
+          [
+            "AureusERP (aureuserp)",
+            "aureuserp/aureuserp",
+            "MIT",
+            "12,536",
+            "2026-12-24",
+            "False",
+            "https://github.com/aureuserp/aureuserp"
+          ],
+          [
+            "Grocy (grocy)",
+            "grocy/grocy",
+            "MIT",
+            "9,808",
+            "2026-12-20",
+            "False",
+            "https://github.com/grocy/grocy"
+          ],
+          [
+            "LibreSprite (libresprite)",
+            "LibreSprite/LibreSprite",
+            "GPL-2.0",
+            "9,090",
+            "2026-12-25",
+            "False",
+            "https://github.com/LibreSprite/LibreSprite"
+          ],
+          [
+            "pdfcpu (pdfcpu)",
+            "pdfcpu/pdfcpu",
+            "Apache-2.0",
+            "8,952",
+            "2026-11-02",
+            "False",
+            "https://github.com/pdfcpu/pdfcpu"
+          ],
+          [
+            "InvenTree (inventree)",
+            "inventree/InvenTree",
+            "MIT",
+            "8,257",
+            "2026-12-25",
+            "False",
+            "https://github.com/inventree/InvenTree"
+          ],
+          [
+            "Print.js (print-js)",
+            "crabbly/Print.js",
+            "MIT",
+            "4,541",
+            "2026-07-24",
+            "False",
+            "https://github.com/crabbly/Print.js"
+          ],
+          [
+            "Part-DB (part-db)",
+            "Part-DB/Part-DB-server",
+            "AGPL-3.0",
+            "1,894",
+            "2026-12-25",
+            "False",
+            "https://github.com/Part-DB/Part-DB-server"
+          ],
+          [
+            "Apache OFBiz (ofbiz)",
+            "apache/ofbiz-framework",
+            "Apache-2.0",
+            "1,191",
+            "2026-12-24",
+            "False",
+            "https://github.com/apache/ofbiz-framework"
+          ],
+          [
+            "SolidInvoice (solidinvoice-print)",
+            "SolidInvoice/SolidInvoice",
+            "MIT",
+            "1,006",
+            "2026-12-24",
+            "False",
+            "https://github.com/SolidInvoice/SolidInvoice"
+          ],
+          [
+            "MyCompany ERP (lsfusion-erp)",
+            "lsfusion-solutions/mycompany",
+            "Apache-2.0",
+            "407",
+            "2026-12-24",
+            "False",
+            "https://github.com/lsfusion-solutions/mycompany"
+          ],
+          [
+            "Brother QL Web (brother-ql-web)",
+            "pklaus/brother_ql_web",
+            "GPL-3.0",
+            "327",
+            "2026-10-10",
+            "False",
+            "https://github.com/pklaus/brother_ql_web"
+          ],
+          [
+            "TOTAL (16 active repos)",
+            "All clean-SPDX entries",
+            "6 SPDX IDs",
+            "199,263",
+            "2026-07-24 to 2026-12-25",
+            "0 archived",
+            "Verified 2026-12-25"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX License Distribution and Practical Obligations",
+      "paragraphs": [
+        "Grouping the 16 surviving repositories by SPDX license highlights a comfortable baseline for commercial print shops and software builders. Over three-quarters of total stars (151,025 of 199,263, or 75.79%) sit inside MIT or Apache-2.0 repositories. Those permissive licenses generally allow commercial deployment, internal modification, and embedding into proprietary web-to-print storefronts as long as copyright notices and license texts are preserved (plus NOTICE files and patent-grant terms under Apache-2.0).",
+        "The remaining four repositories (48,238 stars, or 24.21%) use copyleft terms whose practical impact depends heavily on whether you merely run a tool internally, distribute modified binaries, or offer a modified service over a network. The summaries below are high-level engineering guidance, not legal advice; consult qualified software-licensing counsel before redistributing modified copyleft code or building commercial SaaS around it."
+      ],
+      "table": {
+        "headers": [
+          "SPDX Identifier",
+          "Repos",
+          "Star Total",
+          "Share of 199,263",
+          "Category",
+          "Typical Print-Shop / SaaS Consideration"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "8",
+            "107,514",
+            "53.96%",
+            "Permissive",
+            "Retain copyright and license notice; widely compatible with custom storefronts."
+          ],
+          [
+            "Apache-2.0",
+            "4",
+            "43,511",
+            "21.84%",
+            "Permissive",
+            "Retain notices and document modifications; includes explicit patent grant clause."
+          ],
+          [
+            "LGPL-2.1",
+            "1",
+            "36,927",
+            "18.53%",
+            "Weak copyleft",
+            "FreeCAD: internal desktop CAD use is common; watch linking rules if redistributed."
+          ],
+          [
+            "GPL-2.0",
+            "1",
+            "9,090",
+            "4.56%",
+            "Strong copyleft",
+            "LibreSprite: fine as a standalone art tool; distributed derivative code must stay GPL-2.0."
+          ],
+          [
+            "AGPL-3.0",
+            "1",
+            "1,894",
+            "0.95%",
+            "Network copyleft",
+            "Part-DB: offering modified versions over a network triggers source-disclosure rules."
+          ],
+          [
+            "GPL-3.0",
+            "1",
+            "327",
+            "0.16%",
+            "Strong copyleft",
+            "Brother QL Web: running unmodified internally is simple; distributing modified forks shares source."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4 Excluded Open-Source Repositories (Audit Table Only — Not in Catalog)",
+      "paragraphs": [
+        "Strict clean-SPDX filtering deliberately excludes four widely known repositories totaling 161,895 GitHub stars. All four are actively maintained (pushedAt between 2026-12-23 and 2026-12-25) and unarchived (archived=False). Yet none of them appear in InkBroadbill's catalog cards because GitHub's automated SPDX detection returns NOASSERTION or NONE.",
+        "Why does NOASSERTION or NONE matter? When a repository mixes licenses across directories, ships enterprise add-ons alongside community code, uses a custom license file, or omits a standard machine-readable LICENSE header, automated tooling cannot confirm a single clean SPDX identifier. That does not mean these projects are unusable or non-open-source—it means a shop or software vendor must manually inspect the repository's full LICENSE, NOTICE, and commercial enterprise folders before deploying them, rather than trusting a directory badge."
+      ],
+      "table": {
+        "headers": [
+          "GitHub Repository",
+          "SPDX Metadata",
+          "Stars",
+          "Last Pushed (pushedAt)",
+          "Archived",
+          "Catalog Exclusion Reason"
+        ],
+        "rows": [
+          [
+            "Stirling-Tools/Stirling-PDF",
+            "NOASSERTION",
+            "99,809",
+            "2026-12-25",
+            "False",
+            "Ambiguous/missing SPDX license identifier; not in InkBroadbill catalog."
+          ],
+          [
+            "odoo/odoo",
+            "NOASSERTION",
+            "56,678",
+            "2026-12-25",
+            "False",
+            "Ambiguous/missing SPDX license identifier; not in InkBroadbill catalog."
+          ],
+          [
+            "crbnos/carbon",
+            "NOASSERTION",
+            "2,923",
+            "2026-12-25",
+            "False",
+            "Ambiguous/missing SPDX license identifier; not in InkBroadbill catalog."
+          ],
+          [
+            "metasfresh/metasfresh",
+            "NONE",
+            "2,485",
+            "2026-12-23",
+            "False",
+            "No machine-readable SPDX license identifier; not in InkBroadbill catalog."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Media-Capture Skip Note: frappe/erpnext (erpnext-print)",
+      "paragraphs": [
+        "Separate from the four SPDX exclusions above, frappe/erpnext (internal reference slug erpnext-print) is also absent from the 165-item InkBroadbill directory catalog. It was skipped during media capture because its homepage preview capture was missing or blocked.",
+        "Every entry in InkBroadbill's live directory requires a 1:1 verified local logo and captured homepage preview. Rather than shipping a broken card or placeholder image, erpnext-print was excluded from catalog cards and star totals (199,263 stars counts strictly the 16 surviving clean-SPDX catalog repos). Teams evaluating ERPNext outside this directory should independently verify its current repository license files, hosting requirements, and print-shop customization scope."
+      ]
+    },
+    {
+      "heading": "Functional Grouping and Activity Recency Across the 16 Clean-SPDX Repos",
+      "paragraphs": [
+        "Stars alone do not tell a print shop which repository replaces which SaaS module. The table below groups all 16 verified projects into six shop workflows—from interactive canvas customization and raster image processing to PDF generation, inventory control, ERP/invoicing, and thermal label printing—alongside each project's exact December 2026 or mid-to-late 2026 push window.",
+        "Pay special attention to Print.js (pushedAt=2026-07-24), Brother QL Web (pushedAt=2026-10-10), and pdfcpu (pushedAt=2026-11-02). Mature utilities naturally receive fewer daily commits than full ERP platforms, yet teams deploying them in production should still pin tested releases and monitor issue trackers for browser or OS compatibility updates."
+      ],
+      "table": {
+        "headers": [
+          "Print-Shop Workflow",
+          "Repositories (SPDX)",
+          "Combined Stars",
+          "Activity Recency (pushedAt)",
+          "Key Role in Shop Operations"
+        ],
+        "rows": [
+          [
+            "CAD & Raster Prep",
+            "FreeCAD (LGPL-2.1), LibreSprite (GPL-2.0)",
+            "46,017",
+            "2026-12-24 to 2026-12-25",
+            "3D/sign structure modeling and pixel/artwork editing on workstations"
+          ],
+          [
+            "Canvas, Vector & Image Processing",
+            "sharp (Apache-2.0), Fabric.js (MIT), SVGO (MIT)",
+            "87,452",
+            "2026-12-06 to 2026-12-23",
+            "Browser design canvas, SVG optimization, and server-side raster transforms"
+          ],
+          [
+            "PDF Assembly & Browser Printing",
+            "react-pdf (MIT), pdfcpu (Apache-2.0), Print.js (MIT)",
+            "30,368",
+            "2026-07-24 to 2026-12-24",
+            "Programmatic PDF creation, PDF inspection/assembly, and client print triggers"
+          ],
+          [
+            "ERP & Shop Invoicing",
+            "AureusERP (MIT), Apache OFBiz (Apache-2.0), SolidInvoice (MIT), MyCompany ERP (Apache-2.0)",
+            "15,140",
+            "2026-12-24",
+            "Order management, accounting, invoicing, and quote-to-cash foundations"
+          ],
+          [
+            "Inventory & Consumables",
+            "Grocy (MIT), InvenTree (MIT), Part-DB (AGPL-3.0)",
+            "19,959",
+            "2026-12-20 to 2026-12-25",
+            "Blank garment, ink/vinyl consumable, and component stock tracking"
+          ],
+          [
+            "Thermal Label Printing",
+            "Brother QL Web (GPL-3.0)",
+            "327",
+            "2026-10-10",
+            "Web interface for local shipping, bin, and job-ticket label printers"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Practical Self-Hosting Stack Combinations (Not Legal Advice)",
+      "paragraphs": [
+        "Most print shops combine three to five focused open-source tools rather than hunting for a single free replacement to commercial MIS platforms like YoPrint ($59/mo annual base), shopVOX ($109/mo base), CoreBridge ($99/mo starter), SignTracker ($65/mo), DecoNetwork ($239/mo), or Ordant ($295/mo). The table below outlines three practical combinations drawn strictly from the 16 clean-SPDX repositories—always factoring in engineering labor, hosting security, backup costs, and internal license review."
+      ],
+      "table": {
+        "headers": [
+          "Stack Profile",
+          "Included Clean-SPDX Repos",
+          "License Mix",
+          "Best-Fit Shop Scenario",
+          "Key Operational & License Caveat"
+        ],
+        "rows": [
+          [
+            "1. All-Permissive Web-to-Print & Billing Stack",
+            "Fabric.js + SVGO + sharp + react-pdf + pdfcpu + SolidInvoice or AureusERP",
+            "MIT + Apache-2.0 only",
+            "Technical shop or software builder embedding a customizer into a commercial store",
+            "Lowest licensing friction; keep notices/NOTICE files. Self-build UX, proofing, and payments."
+          ],
+          [
+            "2. Permissive Ops + Workstation CAD/Art Stack",
+            "InvenTree or Grocy + Apache OFBiz or MyCompany ERP + FreeCAD + LibreSprite",
+            "MIT / Apache-2.0 server + LGPL-2.1 / GPL-2.0 desktop",
+            "Sign fabricator or custom shop running desktop design locally and permissive ERP on servers",
+            "Keep desktop GPL/LGPL tools standalone; confirm counsel if bundling modified binaries."
+          ],
+          [
+            "3. Shop-Floor Stock & Label Utility Stack",
+            "Part-DB + Brother QL Web + Print.js",
+            "AGPL-3.0 + GPL-3.0 + MIT",
+            "Internal LAN team tracking specialty parts/hardware and printing bin or box labels",
+            "AGPL-3.0 triggers source-sharing obligations if you modify and expose Part-DB over a network."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Total Cost Reality Check: Free Code vs Paid SaaS",
+      "paragraphs": [
+        "Open-source licensing eliminates monthly vendor fees, not total cost of ownership. A five-seat commercial shop spending roughly $65/mo to $295/mo on hosted print MIS software avoids server patching, database backups, TLS renewals, custom artwork proofing workflows, and upgrade regressions. Before choosing a self-hosted stack strictly to save $1,000 to $3,500 per year, price your engineering time realistically.",
+        "Also remember that software license compliance does not cover operational print-shop compliance. Regardless of whether you self-host MIT repositories or subscribe to commercial SaaS, artwork copyright and trademark screening, ink/chemical SDS records, OSHA workplace safety reviews, and sales-tax filings remain separate legal responsibilities."
+      ],
+      "bullets": [
+        "Verify exact license files inside every Git tag or commit you actually deploy—even for clean-SPDX repos—because transitive sub-dependencies can carry separate licenses.",
+        "For the 4 excluded repos (Stirling-PDF, odoo, carbon, metasfresh), manually review dual-licensing folders, community vs enterprise splits, and custom license text before adoption.",
+        "Budget ongoing hours for upgrades, backups, SSL certificates, and printing hardware drivers when comparing OSS against hosted tools.",
+        "Use permissive MIT + Apache-2.0 combinations whenever you plan to build customer-facing SaaS or proprietary storefronts around print automation."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many open-source repositories are in InkBroadbill's catalog, and what is their combined star count?",
+      "a": "InkBroadbill catalogs exactly 16 active, clean-SPDX open-source repositories totaling 199,263 GitHub stars as of 2026-12-25, with 0 archived repositories."
+    },
+    {
+      "q": "Why were Stirling-PDF, Odoo, Carbon, and metasfresh excluded despite having 161,895 combined stars?",
+      "a": "All four report ambiguous or missing SPDX license identifiers in GitHub metadata: Stirling-Tools/Stirling-PDF (99,809 stars), odoo/odoo (56,678 stars), and crbnos/carbon (2,923 stars) report NOASSERTION, while metasfresh/metasfresh (2,485 stars) reports NONE. InkBroadbill excludes them from catalog cards so readers do not assume a single verified SPDX license applies."
+    },
+    {
+      "q": "Why is frappe/erpnext (erpnext-print) missing from the open-source audit list?",
+      "a": "Unlike the four SPDX exclusions, frappe/erpnext (erpnext-print) was skipped from the directory catalog during media capture because its homepage preview capture was missing or blocked. Every live InkBroadbill catalog card requires a verified local logo and homepage preview."
+    },
+    {
+      "q": "Which of the 16 catalog repositories are safest for building a custom commercial web-to-print storefront?",
+      "a": "From a licensing simplicity perspective, the 12 permissive repositories (8 MIT totaling 107,514 stars and 4 Apache-2.0 totaling 43,511 stars—151,025 stars combined, or 75.79%) have the fewest redistribution obligations, generally requiring preserved copyright, license, and Apache NOTICE files. Always verify transitive dependencies and consult legal counsel before shipping."
+    },
+    {
+      "q": "What is the practical difference between GPL-2.0/GPL-3.0 and AGPL-3.0 in this catalog?",
+      "a": "In this catalog, LibreSprite (GPL-2.0) and Brother QL Web (GPL-3.0) carry strong copyleft obligations tied primarily to distributing modified software. Part-DB (AGPL-3.0) adds a network-interaction trigger, meaning modified versions exposed to users over a network can trigger source-code sharing duties. Internal unmodified usage is very different from modified SaaS hosting—review specifics with legal counsel."
+    },
+    {
+      "q": "Are any of the 16 clean-SPDX repositories archived or stale?",
+      "a": "No—0 of the 16 are archived (archived=False). Thirteen pushed updates in December 2026, pdfcpu pushed on 2026-11-02, Brother QL Web pushed on 2026-10-10, and Print.js pushed on 2026-07-24. All remain active as of 2026-12-25."
+    },
+    {
+      "q": "Does this audit constitute legal advice for software licensing or print-shop compliance?",
+      "a": "No. This guide catalogs publicly visible SPDX metadata and activity timestamps for budgeting and technical planning only. It is not legal counsel, artwork copyright/trademark clearance, ink/chemical SDS compliance, OSHA certification, or sales-tax filing advice."
+    }
+  ],
+  "sources": [
+    {
+      "label": "FreeCAD/FreeCAD (LGPL-2.1)",
+      "url": "https://github.com/FreeCAD/FreeCAD"
+    },
+    {
+      "label": "lovell/sharp (Apache-2.0)",
+      "url": "https://github.com/lovell/sharp"
+    },
+    {
+      "label": "fabricjs/fabric.js (MIT)",
+      "url": "https://github.com/fabricjs/fabric.js"
+    },
+    {
+      "label": "svg/svgo (MIT)",
+      "url": "https://github.com/svg/svgo"
+    },
+    {
+      "label": "diegomura/react-pdf (MIT)",
+      "url": "https://github.com/diegomura/react-pdf"
+    },
+    {
+      "label": "aureuserp/aureuserp (MIT)",
+      "url": "https://github.com/aureuserp/aureuserp"
+    },
+    {
+      "label": "grocy/grocy (MIT)",
+      "url": "https://github.com/grocy/grocy"
+    },
+    {
+      "label": "LibreSprite/LibreSprite (GPL-2.0)",
+      "url": "https://github.com/LibreSprite/LibreSprite"
+    },
+    {
+      "label": "pdfcpu/pdfcpu (Apache-2.0)",
+      "url": "https://github.com/pdfcpu/pdfcpu"
+    },
+    {
+      "label": "inventree/InvenTree (MIT)",
+      "url": "https://github.com/inventree/InvenTree"
+    },
+    {
+      "label": "crabbly/Print.js (MIT)",
+      "url": "https://github.com/crabbly/Print.js"
+    },
+    {
+      "label": "Part-DB/Part-DB-server (AGPL-3.0)",
+      "url": "https://github.com/Part-DB/Part-DB-server"
+    },
+    {
+      "label": "apache/ofbiz-framework (Apache-2.0)",
+      "url": "https://github.com/apache/ofbiz-framework"
+    },
+    {
+      "label": "SolidInvoice/SolidInvoice (MIT)",
+      "url": "https://github.com/SolidInvoice/SolidInvoice"
+    },
+    {
+      "label": "lsfusion-solutions/mycompany (Apache-2.0)",
+      "url": "https://github.com/lsfusion-solutions/mycompany"
+    },
+    {
+      "label": "pklaus/brother_ql_web (GPL-3.0)",
+      "url": "https://github.com/pklaus/brother_ql_web"
+    },
+    {
+      "label": "InkBroadbill 2026 Print Software Pricing Directory",
+      "url": "https://inkbroadbill.windseed.app"
+    }
+  ]
+}

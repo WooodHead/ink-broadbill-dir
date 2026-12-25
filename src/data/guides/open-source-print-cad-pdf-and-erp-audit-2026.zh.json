@@ -1,0 +1,533 @@
+{
+  "slug": "open-source-print-cad-pdf-and-erp-audit-2026",
+  "title": "2026 开源印刷、CAD、PDF 与车间 ERP 许可证核查",
+  "subtitle": "核查 16 个活跃且 SPDX 许可证清晰的 GitHub 仓库（合计 199,263 星标），并列明 4 个因许可不明确而排除的热门项目。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "InkBroadbill 仅收录公开可见的软件价格与开源许可证信息，用于印刷门店预算参考。本页面内容不构成图案版权或商标核查、油墨及化学品 SDS 安全合规、OSHA 认证或销售税申报建议。具体用户档位、交易手续费与上线辅导费用请直接向厂商核实。",
+  "sections": [
+    {
+      "heading": "核心结论：为什么本目录只收录 SPDX 清晰的活跃仓库",
+      "paragraphs": [
+        "开源印刷软件免去了按月支付的订阅费，却带来另一类容易被忽略的预算风险：许可证条款不明确，以及项目长期停止维护。在 InkBroadbill 收录的 165 个已核验目录项目中（在线定制打印 39 个、按需打印与直邮代发 36 个、丝印绣花 32 个、标牌宽幅 32 个、印刷车间 MIS 26 个），共有 16 个开源项目在 2026-12-25 同时通过了活跃度检查和清晰 SPDX 许可证核验。",
+        "这 16 个保留在目录中的活跃仓库合计拥有 199,263 个 GitHub 星标，已归档（archived）项目为 0 个。其中 12 个仓库（151,025 星标，占目录开源总星标的 75.79%）采用宽松型 MIT 或 Apache-2.0 许可证；另外 4 个仓库（48,238 星标，占 24.21%）采用 LGPL-2.1、GPL-2.0、GPL-3.0 或 AGPL-3.0 传染性许可证。",
+        "同样重要的是明确列出被排除的项目。另有 4 个知名度很高、合计 161,895 星标的开源仓库，因为 GitHub 的 SPDX 许可证字段返回 NOASSERTION 或 NONE，未被纳入本目录卡片。此外，frappe/erpnext（内部标识 erpnext-print）在媒体采集阶段因首页预览缺失或受阻而跳过。下面将全部保留项、排除项与跳过说明逐一列出，避免技术团队误以为我们漏查了热门项目。"
+      ],
+      "bullets": [
+        "已收录的清晰 SPDX 仓库：16 个活跃项目，合计 199,263 星标，0 个已归档。",
+        "宽松型许可证占绝对多数：8 个 MIT（107,514 星标）+ 4 个 Apache-2.0（43,511 星标）= 151,025 星标（75.79%）。",
+        "传染性许可证需额外评估：LGPL-2.1 有 1 个（36,927），GPL-2.0 有 1 个（9,090），AGPL-3.0 有 1 个（1,894），GPL-3.0 有 1 个（327）。",
+        "排除核查表：4 个热门仓库合计 161,895 星标，均因 NOASSERTION 或 NONE 未进入目录。",
+        "截图跳过说明：frappe/erpnext（erpnext-print）因首页预览缺失或受阻未列入目录卡片。"
+      ]
+    },
+    {
+      "heading": "16 个活跃且 SPDX 清晰仓库完整核查总表",
+      "paragraphs": [
+        "下表完整列出 InkBroadbill 目录内全部 16 个开源项目，按 GitHub 星标从高到低排列。星标数、SPDX 许可证标识、最近推送日期（pushedAt）和归档状态均以 2026-12-25 核验结果为准。表格末尾汇总行核对了 16 个仓库的星标总和为 199,263，且无一归档。",
+        "这批仓库的维护活跃度非常集中：16 个项目里有 13 个在 2026 年 12 月仍有代码推送，即使间隔最久的 Print.js（pushedAt=2026-07-24）距离核验日也仅约五个月。对于希望长期自建系统、降低依赖停更风险的印刷厂来说，这是很实用的筛选标准。"
+      ],
+      "table": {
+        "headers": [
+          "项目名称（目录标识）",
+          "GitHub 仓库",
+          "SPDX 许可证",
+          "星标数",
+          "最近推送日期",
+          "是否归档",
+          "官方仓库链接"
+        ],
+        "rows": [
+          [
+            "FreeCAD（freecad）",
+            "FreeCAD/FreeCAD",
+            "LGPL-2.1",
+            "36,927",
+            "2026-12-24",
+            "否",
+            "https://github.com/FreeCAD/FreeCAD"
+          ],
+          [
+            "sharp（sharp-img）",
+            "lovell/sharp",
+            "Apache-2.0",
+            "32,961",
+            "2026-12-22",
+            "否",
+            "https://github.com/lovell/sharp"
+          ],
+          [
+            "Fabric.js（fabric-js）",
+            "fabricjs/fabric.js",
+            "MIT",
+            "31,603",
+            "2026-12-23",
+            "否",
+            "https://github.com/fabricjs/fabric.js"
+          ],
+          [
+            "SVGO（svgo）",
+            "svg/svgo",
+            "MIT",
+            "22,888",
+            "2026-12-06",
+            "否",
+            "https://github.com/svg/svgo"
+          ],
+          [
+            "react-pdf（react-pdf）",
+            "diegomura/react-pdf",
+            "MIT",
+            "16,875",
+            "2026-12-24",
+            "否",
+            "https://github.com/diegomura/react-pdf"
+          ],
+          [
+            "AureusERP（aureuserp）",
+            "aureuserp/aureuserp",
+            "MIT",
+            "12,536",
+            "2026-12-24",
+            "否",
+            "https://github.com/aureuserp/aureuserp"
+          ],
+          [
+            "Grocy（grocy）",
+            "grocy/grocy",
+            "MIT",
+            "9,808",
+            "2026-12-20",
+            "否",
+            "https://github.com/grocy/grocy"
+          ],
+          [
+            "LibreSprite（libresprite）",
+            "LibreSprite/LibreSprite",
+            "GPL-2.0",
+            "9,090",
+            "2026-12-25",
+            "否",
+            "https://github.com/LibreSprite/LibreSprite"
+          ],
+          [
+            "pdfcpu（pdfcpu）",
+            "pdfcpu/pdfcpu",
+            "Apache-2.0",
+            "8,952",
+            "2026-11-02",
+            "否",
+            "https://github.com/pdfcpu/pdfcpu"
+          ],
+          [
+            "InvenTree（inventree）",
+            "inventree/InvenTree",
+            "MIT",
+            "8,257",
+            "2026-12-25",
+            "否",
+            "https://github.com/inventree/InvenTree"
+          ],
+          [
+            "Print.js（print-js）",
+            "crabbly/Print.js",
+            "MIT",
+            "4,541",
+            "2026-07-24",
+            "否",
+            "https://github.com/crabbly/Print.js"
+          ],
+          [
+            "Part-DB（part-db）",
+            "Part-DB/Part-DB-server",
+            "AGPL-3.0",
+            "1,894",
+            "2026-12-25",
+            "否",
+            "https://github.com/Part-DB/Part-DB-server"
+          ],
+          [
+            "Apache OFBiz（ofbiz）",
+            "apache/ofbiz-framework",
+            "Apache-2.0",
+            "1,191",
+            "2026-12-24",
+            "否",
+            "https://github.com/apache/ofbiz-framework"
+          ],
+          [
+            "SolidInvoice（solidinvoice-print）",
+            "SolidInvoice/SolidInvoice",
+            "MIT",
+            "1,006",
+            "2026-12-24",
+            "否",
+            "https://github.com/SolidInvoice/SolidInvoice"
+          ],
+          [
+            "MyCompany ERP（lsfusion-erp）",
+            "lsfusion-solutions/mycompany",
+            "Apache-2.0",
+            "407",
+            "2026-12-24",
+            "否",
+            "https://github.com/lsfusion-solutions/mycompany"
+          ],
+          [
+            "Brother QL Web（brother-ql-web）",
+            "pklaus/brother_ql_web",
+            "GPL-3.0",
+            "327",
+            "2026-10-10",
+            "否",
+            "https://github.com/pklaus/brother_ql_web"
+          ],
+          [
+            "合计（16 个活跃项目）",
+            "全部已核验目录项",
+            "6 类 SPDX 标识",
+            "199,263",
+            "2026-07-24 至 2026-12-25",
+            "0 个归档",
+            "核验日期：2026-12-25"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX 许可证分布与常见使用限制",
+      "paragraphs": [
+        "按许可证汇总后可以看到，商业印刷门店和软件开发团队的选择空间相当宽裕。在全部 199,263 星标中，有 151,025 星标（75.79%）集中在 MIT 与 Apache-2.0 两个宽松型许可证下。它们通常允许商用部署、内部二次开发以及集成进自研在线定制商城，只需按规定保留版权声明、许可证全文，并在 Apache-2.0 下保留 NOTICE 文件与专利授权条款。",
+        "其余 4 个项目（合计 48,238 星标，占 24.21%）属于弱传染或强传染型许可证。实际约束取决于你是仅在门店内部原样使用、修改后对外分发软件包，还是修改后通过网络对外提供服务。以下表格仅作技术选型参考，不构成正式法律意见；若计划对外分发改动版本或以此开发商业收费服务，请务必咨询专业律师。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 标识",
+          "仓库数量",
+          "星标合计",
+          "占 199,263 比例",
+          "许可类型",
+          "印刷门店与商业开发常见注意事项"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "8",
+            "107,514",
+            "53.96%",
+            "宽松型",
+            "保留版权声明和许可文本即可，便于集成到自研商城与内部系统。"
+          ],
+          [
+            "Apache-2.0",
+            "4",
+            "43,511",
+            "21.84%",
+            "宽松型",
+            "保留版权、NOTICE 文件与修改说明，条款包含明确的专利授权说明。"
+          ],
+          [
+            "LGPL-2.1",
+            "1",
+            "36,927",
+            "18.53%",
+            "弱传染型",
+            "FreeCAD：作为桌面端设计工具日常使用很常见；对外重新打包分发时需留意链接要求。"
+          ],
+          [
+            "GPL-2.0",
+            "1",
+            "9,090",
+            "4.56%",
+            "强传染型",
+            "LibreSprite：独立用作图工具没问题；若对外分发修改后的衍生程序，需按 GPL-2.0 开放源码。"
+          ],
+          [
+            "AGPL-3.0",
+            "1",
+            "1,894",
+            "0.95%",
+            "网络传染型",
+            "Part-DB：修改后若通过网络向外部用户提供服务，通常需要开放修改后的源码。"
+          ],
+          [
+            "GPL-3.0",
+            "1",
+            "327",
+            "0.16%",
+            "强传染型",
+            "Brother QL Web：内网原样部署使用较简单；若修改并对外分发，需按 GPL-3.0 共享源码。"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4 个被排除的热门开源仓库（仅作核查记录，未收入目录）",
+      "paragraphs": [
+        "严格的 SPDX 清晰度规则让我们主动排除了 4 个星标极高的开源仓库，它们合计拥有 161,895 个 GitHub 星标。截至 2026-12-25，这 4 个项目均处于活跃更新状态（最近推送日期为 2026-12-23 至 2026-12-25），且没有被归档。但因为 GitHub 识别出的 SPDX 字段为 NOASSERTION 或 NONE，它们没有出现在 InkBroadbill 的目录卡片中。",
+        "为什么 NOASSERTION 或 NONE 必须单独标出？常见原因包括仓库内不同文件夹混用多套许可证、社区版代码与商业版附加模块并存、采用了自定义许可文本，或缺少标准的机器可读 LICENSE 文件头。这并不代表项目不能使用，也不等于闭源；它意味着部署前必须由团队人工逐份核查仓库里的 LICENSE、NOTICE 与商业授权条款，不能只靠一个目录徽章判断合规。"
+      ],
+      "table": {
+        "headers": [
+          "GitHub 仓库",
+          "SPDX 状态",
+          "星标数",
+          "最近推送日期",
+          "是否归档",
+          "排除原因"
+        ],
+        "rows": [
+          [
+            "Stirling-Tools/Stirling-PDF",
+            "NOASSERTION",
+            "99,809",
+            "2026-12-25",
+            "否",
+            "SPDX 许可证标识不明确，未纳入 InkBroadbill 目录。"
+          ],
+          [
+            "odoo/odoo",
+            "NOASSERTION",
+            "56,678",
+            "2026-12-25",
+            "否",
+            "SPDX 许可证标识不明确，未纳入 InkBroadbill 目录。"
+          ],
+          [
+            "crbnos/carbon",
+            "NOASSERTION",
+            "2,923",
+            "2026-12-25",
+            "否",
+            "SPDX 许可证标识不明确，未纳入 InkBroadbill 目录。"
+          ],
+          [
+            "metasfresh/metasfresh",
+            "NONE",
+            "2,485",
+            "2026-12-23",
+            "否",
+            "缺少机器可读的 SPDX 许可证标识，未纳入 InkBroadbill 目录。"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "媒体采集跳过说明：frappe/erpnext（erpnext-print）",
+      "paragraphs": [
+        "除上述 4 个因 SPDX 不明确而排除的项目外，frappe/erpnext（内部引用标识 erpnext-print）也未计入 InkBroadbill 的 165 个目录项目之中。它在媒体采集阶段因首页预览图缺失或受阻而被跳过。",
+        "本目录的每一张在线卡片都要求具备 1:1 核验通过的本地图标与首页预览图。为了避免页面出现残缺图片或占位图，erpnext-print 未进入目录卡片，也不计入 199,263 星标合计之中。如果团队打算在目录之外自行评估 ERPNext，请直接前往其官方仓库核查当前许可证文件、部署要求与印刷车间定制工作量。"
+      ]
+    },
+    {
+      "heading": "按印刷车间实际环节分类与维护活跃度对比",
+      "paragraphs": [
+        "单看星标数并不能判断哪款开源项目能替代哪一类付费软件。下表把 16 个已核验仓库按实际业务环节拆分为六组：CAD 与像素图制作、网页画布与图像矢量处理、PDF 生成与浏览器打印、ERP 与开票、库存与耗材管理、热敏标签打印，并标出各组最近的代码推送时间范围。",
+        "选型时可以留意 Print.js（2026-07-24）、Brother QL Web（2026-10-10）和 pdfcpu（2026-11-02）。功能稳定的小工具提交频率天然低于大型 ERP，但上线前仍应锁定经过验证的版本号，并关注浏览器打印或系统驱动更新带来的兼容变化。"
+      ],
+      "table": {
+        "headers": [
+          "印刷车间环节",
+          "包含仓库（SPDX）",
+          "星标合计",
+          "推送时间范围",
+          "在门店里的主要用途"
+        ],
+        "rows": [
+          [
+            "CAD 与像素图准备",
+            "FreeCAD（LGPL-2.1）、LibreSprite（GPL-2.0）",
+            "46,017",
+            "2026-12-24 至 2026-12-25",
+            "三维结构及标牌建模，以及电脑端像素图像编辑"
+          ],
+          [
+            "画布、矢量与图像处理",
+            "sharp（Apache-2.0）、Fabric.js（MIT）、SVGO（MIT）",
+            "87,452",
+            "2026-12-06 至 2026-12-23",
+            "浏览器交互设计画布、SVG 文件精简与服务端图片处理"
+          ],
+          [
+            "PDF 拼装与网页打印",
+            "react-pdf（MIT）、pdfcpu（Apache-2.0）、Print.js（MIT）",
+            "30,368",
+            "2026-07-24 至 2026-12-24",
+            "程序生成 PDF、文档校验拼装以及前端触发打印"
+          ],
+          [
+            "ERP 与开票收款",
+            "AureusERP（MIT）、Apache OFBiz（Apache-2.0）、SolidInvoice（MIT）、MyCompany ERP（Apache-2.0）",
+            "15,140",
+            "2026-12-24",
+            "订单记录、财务账务、报价开票与基础进销存"
+          ],
+          [
+            "库存与耗材跟踪",
+            "Grocy（MIT）、InvenTree（MIT）、Part-DB（AGPL-3.0）",
+            "19,959",
+            "2026-12-20 至 2026-12-25",
+            "白坯服装、油墨与贴膜耗材、零配件库存管理"
+          ],
+          [
+            "热敏标签打印",
+            "Brother QL Web（GPL-3.0）",
+            "327",
+            "2026-10-10",
+            "局域网网页驱动本地热敏打印机输出工单、货位和包裹标签"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "三种实用的自建搭配方案（非法律意见）",
+      "paragraphs": [
+        "绝大多数有技术能力的印刷门店，并不是靠一个开源项目替换掉整套商业 MIS——如 YoPrint（年付基础档 $59/月起）、shopVOX（$109/月起）、CoreBridge（$99/月起）、SignTracker（$65/月）、DecoNetwork（$239/月）或 Ordant（$295/月）——而是挑选 3 至 5 个分工清晰的项目按需配合。下表给出三种仅基于上述 16 个清晰 SPDX 项目的参考方案，预算时务必另加服务器托管、自动备份与开发维护工时。"
+      ],
+      "table": {
+        "headers": [
+          "搭配方案名称",
+          "选用的清晰 SPDX 仓库",
+          "许可证构成",
+          "适合的门店场景",
+          "运维与许可提示"
+        ],
+        "rows": [
+          [
+            "1. 纯宽松型在线定制与账单方案",
+            "Fabric.js + SVGO + sharp + react-pdf + pdfcpu + SolidInvoice 或 AureusERP",
+            "仅 MIT + Apache-2.0",
+            "自建在线定制商城或面向商业客户开发软件的团队",
+            "许可阻力最低，保留声明与 NOTICE 文件即可；需自行补齐审稿和支付模块。"
+          ],
+          [
+            "2. 宽松型服务端 + 桌面端建模作图方案",
+            "InvenTree 或 Grocy + Apache OFBiz 或 MyCompany ERP + FreeCAD + LibreSprite",
+            "服务端 MIT / Apache-2.0 + 桌面端 LGPL-2.1 / GPL-2.0",
+            "标牌制作或定制车间，电脑端用开源作图，服务端运行业务管理",
+            "桌面端工具建议独立安装使用；若要修改并打包分发给外部客户，先咨询律师。"
+          ],
+          [
+            "3. 车间库存与热敏标签小工具方案",
+            "Part-DB + Brother QL Web + Print.js",
+            "AGPL-3.0 + GPL-3.0 + MIT",
+            "仅在内网使用的物料零件管理与货位标签打印小团队",
+            "若修改 Part-DB 代码并通过网络对外提供访问，会涉及 AGPL-3.0 源码公开要求。"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "总成本现实核查：免费代码与付费 SaaS 怎么权衡",
+      "paragraphs": [
+        "开源许可证免掉的是软件授权费，而不是总拥有成本。一家 5 人规模的印刷厂如果每年花约 $1,000 至 $3,500 使用托管型车间软件，省去的是服务器打补丁、数据库异地备份、SSL 证书续期、在线审稿开发以及升级故障排查的时间。在为了节省订阅费决定自建之前，先按真实时薪算一遍维护成本。",
+        "最后需要再次区分软件许可合规与门店日常合规：无论采用 MIT 开源代码还是购买商业软件，图案版权与商标核查、油墨和化学品 SDS 安全文件管理、OSHA 工作场所安全检查以及各地销售税申报，都需要门店另行承担责任。"
+      ],
+      "bullets": [
+        "即便选用了清晰的 SPDX 仓库，部署前仍建议核对目标版本标签（Git Tag）里的完整许可文件，避免下层依赖包混入不同协议。",
+        "面对被排除的 4 个仓库（Stirling-PDF、odoo、carbon、metasfresh），采用前请人工逐项查看社区版与商业版划分及自定义许可文本。",
+        "对比开源与商业软件时，把升级测试、自动备份、安全防护和打印机驱动维护的持续工时算进年度预算。",
+        "如果计划把自建工具对外变成商业定制服务，优先选择纯 MIT 与 Apache-2.0 搭配，减少后期法律核查成本。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "InkBroadbill 目录一共收录了多少个开源仓库，星标总数是多少？",
+      "a": "截至 2026-12-25，InkBroadbill 共收录 16 个活跃且 SPDX 许可证清晰的开源仓库，合计 199,263 个 GitHub 星标，已归档项目为 0 个。"
+    },
+    {
+      "q": "为什么 Stirling-PDF、Odoo、Carbon 和 metasfresh 合计超过 16 万星标却被排除？",
+      "a": "这 4 个仓库在 GitHub 元数据中的 SPDX 标识均不清晰或缺失：Stirling-Tools/Stirling-PDF（99,809 星标）、odoo/odoo（56,678 星标）和 crbnos/carbon（2,923 星标）为 NOASSERTION；metasfresh/metasfresh（2,485 星标）为 NONE。为避免读者误以为单一清晰许可适用于整个仓库，本目录将它们单独列在排除核查表中。"
+    },
+    {
+      "q": "为什么 frappe/erpnext（erpnext-print）没有出现在开源核查列表里？",
+      "a": "与上述 4 个因许可证标识问题排除的仓库不同，frappe/erpnext（erpnext-print）是在媒体采集阶段因首页预览图缺失或受阻而被跳过的。InkBroadbill 要求每一张在线目录卡片都具备已核验的本地图标和首页预览图。"
+    },
+    {
+      "q": "16 个目录仓库中，哪些最适合用来搭建自研商业定制商城？",
+      "a": "从许可证简洁度来看，12 个宽松型仓库（8 个 MIT 合计 107,514 星标，4 个 Apache-2.0 合计 43,511 星标，总计 151,025 星标、占比 75.79%）再分发限制最少，通常只需保留版权、许可文本以及 Apache 的 NOTICE 文件。上线前仍应核查下层依赖并咨询专业律师。"
+    },
+    {
+      "q": "目录里的 GPL-2.0 / GPL-3.0 与 AGPL-3.0 在实际使用中有什么区别？",
+      "a": "LibreSprite（GPL-2.0）和 Brother QL Web（GPL-3.0）的强传染要求主要在对外分发修改后的软件时触发；Part-DB（AGPL-3.0）则额外包含网络访问触发条件，即修改后的版本若通过网络对外提供服务，可能触发开放源码的义务。门店内部原样使用与对外商用改造完全不同，具体情况请咨询律师。"
+    },
+    {
+      "q": "这 16 个清晰 SPDX 仓库里有已经归档或长期停更的项目吗？",
+      "a": "没有，已归档数量为 0。其中 13 个在 2026 年 12 月仍有代码推送，其余 3 个分别为 pdfcpu（2026-11-02）、Brother QL Web（2026-10-10）与 Print.js（2026-07-24），截至 2026-12-25 均处于活跃状态。"
+    },
+    {
+      "q": "这篇核查报告能当作软件合规或门店安全认证的法律意见吗？",
+      "a": "不能。本文仅汇总公开可见的 SPDX 元数据与仓库活跃日期，用于预算估算与技术选型参考，不构成法律咨询、图案版权或商标核查、油墨化学品 SDS 安全合规、OSHA 认证或销售税申报建议。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "FreeCAD/FreeCAD（LGPL-2.1）",
+      "url": "https://github.com/FreeCAD/FreeCAD"
+    },
+    {
+      "label": "lovell/sharp（Apache-2.0）",
+      "url": "https://github.com/lovell/sharp"
+    },
+    {
+      "label": "fabricjs/fabric.js（MIT）",
+      "url": "https://github.com/fabricjs/fabric.js"
+    },
+    {
+      "label": "svg/svgo（MIT）",
+      "url": "https://github.com/svg/svgo"
+    },
+    {
+      "label": "diegomura/react-pdf（MIT）",
+      "url": "https://github.com/diegomura/react-pdf"
+    },
+    {
+      "label": "aureuserp/aureuserp（MIT）",
+      "url": "https://github.com/aureuserp/aureuserp"
+    },
+    {
+      "label": "grocy/grocy（MIT）",
+      "url": "https://github.com/grocy/grocy"
+    },
+    {
+      "label": "LibreSprite/LibreSprite（GPL-2.0）",
+      "url": "https://github.com/LibreSprite/LibreSprite"
+    },
+    {
+      "label": "pdfcpu/pdfcpu（Apache-2.0）",
+      "url": "https://github.com/pdfcpu/pdfcpu"
+    },
+    {
+      "label": "inventree/InvenTree（MIT）",
+      "url": "https://github.com/inventree/InvenTree"
+    },
+    {
+      "label": "crabbly/Print.js（MIT）",
+      "url": "https://github.com/crabbly/Print.js"
+    },
+    {
+      "label": "Part-DB/Part-DB-server（AGPL-3.0）",
+      "url": "https://github.com/Part-DB/Part-DB-server"
+    },
+    {
+      "label": "apache/ofbiz-framework（Apache-2.0）",
+      "url": "https://github.com/apache/ofbiz-framework"
+    },
+    {
+      "label": "SolidInvoice/SolidInvoice（MIT）",
+      "url": "https://github.com/SolidInvoice/SolidInvoice"
+    },
+    {
+      "label": "lsfusion-solutions/mycompany（Apache-2.0）",
+      "url": "https://github.com/lsfusion-solutions/mycompany"
+    },
+    {
+      "label": "pklaus/brother_ql_web（GPL-3.0）",
+      "url": "https://github.com/pklaus/brother_ql_web"
+    },
+    {
+      "label": "InkBroadbill 2026 印刷软件价格目录",
+      "url": "https://inkbroadbill.windseed.app"
+    }
+  ]
+}

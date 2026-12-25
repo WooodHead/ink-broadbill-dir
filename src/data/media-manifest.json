@@ -1,0 +1,992 @@
+{
+  "yoprint": {
+    "logo": "/media/items/logos/yoprint.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yoprint.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shopvox": {
+    "logo": "/media/items/logos/shopvox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shopvox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "printiq": {
+    "logo": "/media/items/logos/printiq.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/printiq.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ordant": {
+    "logo": "/media/items/logos/ordant.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ordant.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "corebridge": {
+    "logo": "/media/items/logos/corebridge.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/corebridge.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "presswise": {
+    "logo": "/media/items/logos/presswise.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/presswise.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tharstern": {
+    "logo": "/media/items/logos/tharstern.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tharstern.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lift-erp": {
+    "logo": "/media/items/logos/lift-erp.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/lift-erp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "printreach": {
+    "logo": "/media/items/logos/printreach.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/printreach.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "printplanr": {
+    "logo": "/media/items/logos/printplanr.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/printplanr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "accura-mis": {
+    "logo": "/media/items/logos/accura-mis.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/accura-mis.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "efi-pace": {
+    "logo": "/media/items/logos/efi-pace.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/efi-pace.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docketmanager": {
+    "logo": "/media/items/logos/docketmanager.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docketmanager.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clarity-soft": {
+    "logo": "/media/items/logos/clarity-soft.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/clarity-soft.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "esko-automation": {
+    "logo": "/media/items/logos/esko-automation.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/esko-automation.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "presscentric": {
+    "logo": "/media/items/logos/presscentric.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/presscentric.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "midnight-mis": {
+    "logo": "/media/items/logos/midnight-mis.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/midnight-mis.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tilia-labs": {
+    "logo": "/media/items/logos/tilia-labs.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tilia-labs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kiwiplan": {
+    "logo": "/media/items/logos/kiwiplan.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kiwiplan.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "label-traxx": {
+    "logo": "/media/items/logos/label-traxx.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/label-traxx.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "amtech-encore": {
+    "logo": "/media/items/logos/amtech-encore.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/amtech-encore.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "printvis": {
+    "logo": "/media/items/logos/printvis.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/printvis.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "aureuserp": {
+    "logo": "/media/items/logos/aureuserp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/aureuserp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "solidinvoice-print": {
+    "logo": "/media/items/logos/solidinvoice-print.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/solidinvoice-print.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ofbiz": {
+    "logo": "/media/items/logos/ofbiz.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ofbiz.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lsfusion-erp": {
+    "logo": "/media/items/logos/lsfusion-erp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lsfusion-erp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ordermygear": {
+    "logo": "/media/items/logos/ordermygear.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ordermygear.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brightstores": {
+    "logo": "/media/items/logos/brightstores.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/brightstores.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inksoft": {
+    "logo": "/media/items/logos/inksoft.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/inksoft.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "deconetwork": {
+    "logo": "/media/items/logos/deconetwork.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/deconetwork.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fastmanager": {
+    "logo": "/media/items/logos/fastmanager.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/fastmanager.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shopworx": {
+    "logo": "/media/items/logos/shopworx.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shopworx.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "priceit-software": {
+    "logo": "/media/items/logos/priceit-software.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/priceit-software.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "teesom": {
+    "logo": "/media/items/logos/teesom.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/teesom.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pulse-embroidery": {
+    "logo": "/media/items/logos/pulse-embroidery.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pulse-embroidery.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "embrilliance": {
+    "logo": "/media/items/logos/embrilliance.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/embrilliance.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "melco": {
+    "logo": "/media/items/logos/melco.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/melco.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hatch-embroidery": {
+    "logo": "/media/items/logos/hatch-embroidery.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hatch-embroidery.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wilcom": {
+    "logo": "/media/items/logos/wilcom.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/wilcom.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inkstitch": {
+    "logo": "/media/items/logos/inkstitch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/inkstitch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "t-seps": {
+    "logo": "/media/items/logos/t-seps.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/t-seps.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "simple-seps": {
+    "logo": "/media/items/logos/simple-seps.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/simple-seps.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hoop-talent": {
+    "logo": "/media/items/logos/hoop-talent.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/hoop-talent.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "m-and-r": {
+    "logo": "/media/items/logos/m-and-r.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/m-and-r.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "roq-us": {
+    "logo": "/media/items/logos/roq-us.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/roq-us.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vastex": {
+    "logo": "/media/items/logos/vastex.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vastex.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "anatol": {
+    "logo": "/media/items/logos/anatol.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/anatol.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ryonet": {
+    "logo": "/media/items/logos/ryonet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ryonet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ricoma": {
+    "logo": "/media/items/logos/ricoma.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ricoma.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brown-mfg": {
+    "logo": "/media/items/logos/brown-mfg.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/brown-mfg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zsk-emb": {
+    "logo": "/media/items/logos/zsk-emb.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/zsk-emb.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "supacolor": {
+    "logo": "/media/items/logos/supacolor.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/supacolor.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "transfers-express": {
+    "logo": "/media/items/logos/transfers-express.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/transfers-express.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "libresprite": {
+    "logo": "/media/items/logos/libresprite.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/libresprite.jpg",
+    "previewSource": "github-og"
+  },
+  "heatpress-nation": {
+    "logo": "/media/items/logos/heatpress-nation.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/heatpress-nation.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "common-thread": {
+    "logo": "/media/items/logos/common-thread.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/common-thread.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ninja-transfers": {
+    "logo": "/media/items/logos/ninja-transfers.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ninja-transfers.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "esp-asi": {
+    "logo": "/media/items/logos/esp-asi.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/esp-asi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "onyx-graphics": {
+    "logo": "/media/items/logos/onyx-graphics.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/onyx-graphics.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sai-flexi": {
+    "logo": "/media/items/logos/sai-flexi.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sai-flexi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signtracker": {
+    "logo": "/media/items/logos/signtracker.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/signtracker.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ergosoft": {
+    "logo": "/media/items/logos/ergosoft.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ergosoft.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wasatch": {
+    "logo": "/media/items/logos/wasatch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/wasatch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cutlist-optimizer": {
+    "logo": "/media/items/logos/cutlist-optimizer.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cutlist-optimizer.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "easel-cnc": {
+    "logo": "/media/items/logos/easel-cnc.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/easel-cnc.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "enfocus-switch": {
+    "logo": "/media/items/logos/enfocus-switch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/enfocus-switch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vectric": {
+    "logo": "/media/items/logos/vectric.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vectric.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "carbide-create": {
+    "logo": "/media/items/logos/carbide-create.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/carbide-create.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sure-cuts-a-lot": {
+    "logo": "/media/items/logos/sure-cuts-a-lot.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sure-cuts-a-lot.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "coreldraw": {
+    "logo": "/media/items/logos/coreldraw.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/coreldraw.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signcut": {
+    "logo": "/media/items/logos/signcut.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/signcut.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mutoh": {
+    "logo": "/media/items/logos/mutoh.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mutoh.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "affinity-designer": {
+    "logo": "/media/items/logos/affinity-designer.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/affinity-designer.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hp-latex": {
+    "logo": "/media/items/logos/hp-latex.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hp-latex.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "colorlogic": {
+    "logo": "/media/items/logos/colorlogic.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/colorlogic.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "swissqprint": {
+    "logo": "/media/items/logos/swissqprint.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/swissqprint.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "graphtec": {
+    "logo": "/media/items/logos/graphtec.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/graphtec.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "summa-cut": {
+    "logo": "/media/items/logos/summa-cut.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/summa-cut.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "roland-dga": {
+    "logo": "/media/items/logos/roland-dga.png",
+    "logoSource": "ddg-favicon",
+    "preview": "/media/items/previews/roland-dga.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kongsberg": {
+    "logo": "/media/items/logos/kongsberg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kongsberg.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zund-cut": {
+    "logo": "/media/items/logos/zund-cut.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zund-cut.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "orafol": {
+    "logo": "/media/items/logos/orafol.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/orafol.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wrapmate": {
+    "logo": "/media/items/logos/wrapmate.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/wrapmate.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bannerbuzz": {
+    "logo": "/media/items/logos/bannerbuzz.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bannerbuzz.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "avery-graphics": {
+    "logo": "/media/items/logos/avery-graphics.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/avery-graphics.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brother-ql-web": {
+    "logo": "/media/items/logos/brother-ql-web.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/brother-ql-web.jpg",
+    "previewSource": "github-og"
+  },
+  "buildasign": {
+    "logo": "/media/items/logos/buildasign.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/buildasign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "print-partner": {
+    "logo": "/media/items/logos/print-partner.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/print-partner.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "freecad": {
+    "logo": "/media/items/logos/freecad.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/freecad.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signs-com": {
+    "logo": "/media/items/logos/signs-com.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/signs-com.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pitchprint": {
+    "logo": "/media/items/logos/pitchprint.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pitchprint.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "customily": {
+    "logo": "/media/items/logos/customily.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/customily.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zakeke": {
+    "logo": "/media/items/logos/zakeke.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/zakeke.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lumise": {
+    "logo": "/media/items/logos/lumise.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lumise.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "teeinblue": {
+    "logo": "/media/items/logos/teeinblue.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/teeinblue.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "placeit": {
+    "logo": "/media/items/logos/placeit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/placeit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "designnbuy": {
+    "logo": "/media/items/logos/designnbuy.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/designnbuy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kickflip": {
+    "logo": "/media/items/logos/kickflip.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kickflip.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kittl": {
+    "logo": "/media/items/logos/kittl.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kittl.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mockupmark": {
+    "logo": "/media/items/logos/mockupmark.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mockupmark.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "printxpand": {
+    "logo": "/media/items/logos/printxpand.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/printxpand.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brushyourideas": {
+    "logo": "/media/items/logos/brushyourideas.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/brushyourideas.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "threekit": {
+    "logo": "/media/items/logos/threekit.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/threekit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "onprintshop": {
+    "logo": "/media/items/logos/onprintshop.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/onprintshop.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "expivi": {
+    "logo": "/media/items/logos/expivi.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/expivi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pacdora": {
+    "logo": "/media/items/logos/pacdora.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pacdora.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vectary": {
+    "logo": "/media/items/logos/vectary.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vectary.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "infigo": {
+    "logo": "/media/items/logos/infigo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/infigo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "diecut-templates": {
+    "logo": "/media/items/logos/diecut-templates.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/diecut-templates.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "boxshot": {
+    "logo": "/media/items/logos/boxshot.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/boxshot.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "packlane": {
+    "logo": "/media/items/logos/packlane.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/packlane.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "noissue": {
+    "logo": "/media/items/logos/noissue.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/noissue.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "arka": {
+    "logo": "/media/items/logos/arka.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/arka.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sticker-mule": {
+    "logo": "/media/items/logos/sticker-mule.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sticker-mule.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stickerapp": {
+    "logo": "/media/items/logos/stickerapp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stickerapp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vistaprint": {
+    "logo": "/media/items/logos/vistaprint.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vistaprint.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "packhelp": {
+    "logo": "/media/items/logos/packhelp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/packhelp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "uprinting": {
+    "logo": "/media/items/logos/uprinting.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/uprinting.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smartpress": {
+    "logo": "/media/items/logos/smartpress.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/smartpress.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gotprint": {
+    "logo": "/media/items/logos/gotprint.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gotprint.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "psprint": {
+    "logo": "/media/items/logos/psprint.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/psprint.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "printplace": {
+    "logo": "/media/items/logos/printplace.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/printplace.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fabric-js": {
+    "logo": "/media/items/logos/fabric-js.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fabric-js.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "overnightprints": {
+    "logo": "/media/items/logos/overnightprints.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/overnightprints.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "svgo": {
+    "logo": "/media/items/logos/svgo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/svgo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "react-pdf": {
+    "logo": "/media/items/logos/react-pdf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/react-pdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdfcpu": {
+    "logo": "/media/items/logos/pdfcpu.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdfcpu.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "print-js": {
+    "logo": "/media/items/logos/print-js.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/print-js.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sharp-img": {
+    "logo": "/media/items/logos/sharp-img.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sharp-img.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "printify": {
+    "logo": "/media/items/logos/printify.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/printify.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "printful": {
+    "logo": "/media/items/logos/printful.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/printful.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "printaura": {
+    "logo": "/media/items/logos/printaura.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/printaura.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "apliiq": {
+    "logo": "/media/items/logos/apliiq.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/apliiq.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spod": {
+    "logo": "/media/items/logos/spod.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spod.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gooten": {
+    "logo": "/media/items/logos/gooten.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gooten.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "teelaunch": {
+    "logo": "/media/items/logos/teelaunch.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/teelaunch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tapstitch": {
+    "logo": "/media/items/logos/tapstitch.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/tapstitch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "scalable-press": {
+    "logo": "/media/items/logos/scalable-press.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/scalable-press.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jetprint": {
+    "logo": "/media/items/logos/jetprint.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jetprint.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "teemill": {
+    "logo": "/media/items/logos/teemill.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/teemill.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gearment": {
+    "logo": "/media/items/logos/gearment.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gearment.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dreamship": {
+    "logo": "/media/items/logos/dreamship.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dreamship.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "merchize": {
+    "logo": "/media/items/logos/merchize.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/merchize.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shineon": {
+    "logo": "/media/items/logos/shineon.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shineon.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "contrado": {
+    "logo": "/media/items/logos/contrado.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/contrado.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mixam": {
+    "logo": "/media/items/logos/mixam.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mixam.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lulu": {
+    "logo": "/media/items/logos/lulu.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/lulu.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "blurb": {
+    "logo": "/media/items/logos/blurb.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/blurb.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "printrove": {
+    "logo": "/media/items/logos/printrove.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/printrove.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "prodigi": {
+    "logo": "/media/items/logos/prodigi.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/prodigi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cloudprinter": {
+    "logo": "/media/items/logos/cloudprinter.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cloudprinter.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "qikink": {
+    "logo": "/media/items/logos/qikink.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/qikink.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lob": {
+    "logo": "/media/items/logos/lob.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lob.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "postalytics": {
+    "logo": "/media/items/logos/postalytics.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/postalytics.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "print-one": {
+    "logo": "/media/items/logos/print-one.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/print-one.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shirtee": {
+    "logo": "/media/items/logos/shirtee.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shirtee.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stannp": {
+    "logo": "/media/items/logos/stannp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stannp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spring-pod": {
+    "logo": "/media/items/logos/spring-pod.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spring-pod.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bonfire": {
+    "logo": "/media/items/logos/bonfire.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bonfire.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rushordertees": {
+    "logo": "/media/items/logos/rushordertees.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rushordertees.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inventree": {
+    "logo": "/media/items/logos/inventree.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/inventree.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bookvault": {
+    "logo": "/media/items/logos/bookvault.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/bookvault.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "part-db": {
+    "logo": "/media/items/logos/part-db.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/part-db.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "grocy": {
+    "logo": "/media/items/logos/grocy.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/grocy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "customink": {
+    "logo": "/media/items/logos/customink.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/customink.jpg",
+    "previewSource": "live-screenshot"
+  }
+}

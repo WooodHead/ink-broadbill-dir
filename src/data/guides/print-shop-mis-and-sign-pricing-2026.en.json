@@ -1,0 +1,355 @@
+{
+  "slug": "print-shop-mis-and-sign-pricing-2026",
+  "title": "2026 Print Shop MIS, Apparel & Sign Software Pricing Guide",
+  "subtitle": "Compare seat-based YoPrint and shopVOX plans against flat-tier CoreBridge, SignTracker, DecoNetwork, and Ordant pricing across 1 to 25 users, plus OrderMyGear and InkSoft one-time store licensing.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "InkBroadbill catalogs publicly visible software prices and open-source licenses for print-shop budgeting only. Nothing here constitutes artwork copyright or trademark clearance, ink/chemical SDS safety compliance, OSHA certification, or sales-tax filing advice. Confirm user tiers, transaction fees, and onboarding fees directly with vendors.",
+  "sections": [
+    {
+      "heading": "Executive Summary and Verified Scope",
+      "paragraphs": [
+        "Choosing management software for a screen printing shop, embroidery studio, sign fabricator, or commercial print plant comes down to one structural cost decision: pay per user seat or pay a flat tier that bundles a group of users. At one or two people, seat-based tools look very affordable. As a shop hires estimators, designers, customer service reps, press operators, and installers, extra seats quietly compound every month.",
+        "This guide analyzes the six commercial print MIS, apparel decorator, and sign shop platforms in the InkBroadbill 2026 verified rate-card dataset, alongside two quote-model online store suites. Across the full InkBroadbill directory of 165 catalog items (39 web-to-print, 36 POD and fulfillment, 32 screen and embroidery, 32 sign and wide-format, and 26 print MIS tools), 11 commercial and 3 freemium tools publish transparent USD pricing, 16 active open-source projects carry verified SPDX licenses, and 135 entries operate on custom quotes. All prices in this guide were verified on 2026-12-25.",
+        "Four practical findings emerge from the math across 1, 2, 4, 5, 10, 15, and 25 users. First, YoPrint Basic billed annually is the lowest-cost option for a solo operator ($59/mo) and stays cheaper than SignTracker Unlimited up through 13 users. Second, SignTracker becomes the lowest-cost published option at 2 users ($65/mo) and again from 14 users onward ($189/mo unlimited), saving $7,392/yr compared with 25-user shopVOX Express. Third, shopVOX Express crosses DecoNetwork Enterprise ($439/mo for 25 staff) at 13 users ($457/mo). Fourth, CoreBridge, DecoNetwork, and Ordant charge higher base rates for smaller teams, so they only pay back when bundled online stores, storage quotas, or commercial estimating workflows replace separate subscriptions."
+      ],
+      "bullets": [
+        "Seat-based plans modeled: YoPrint Basic (annual and monthly), YoPrint Pro, and shopVOX Express. shopVOX PRO is documented separately because its published starting price adds $49/user and onboarding from $499 without stating an included seat count in the rate-card summary.",
+        "Flat-tier plans modeled: CoreBridge Starter (higher tiers quoted by tier price without published user caps in our verified summary), SignTracker, DecoNetwork, and Ordant.",
+        "Quote-model online store packages noted: OrderMyGear ($499 / $2,499 / $2,999 one-time store licenses plus payment and store fees) and InkSoft (public pricing redirects to OrderMyGear packages).",
+        "Billing basis: Every monthly and annualized comparison below reflects published USD list prices before optional onboarding fees, payment processing charges, taxes, or custom negotiations."
+      ]
+    },
+    {
+      "heading": "Seat-Based vs Flat-Tier Pricing Structures",
+      "paragraphs": [
+        "Print-shop vendors package user accounts in two distinct ways. Under base-plus-user pricing, you pay a fixed monthly platform fee that includes an initial seat allowance (1 user on YoPrint Basic and shopVOX Express, 5 users on YoPrint Pro), then add a fixed dollar charge for each additional person. Every hire produces an immediate, predictable line item on your next invoice.",
+        "Under flat-tier pricing, your monthly fee stays flat within a seat bracket, storage tier, or store count. SignTracker is the purest example: it sells three monthly tiers (1–2 users, 3–5 users, and Unlimited users) so adding your sixth, tenth, or twenty-fifth staff member costs $0 extra on the Unlimited plan. DecoNetwork and Ordant use wider step brackets (up to 3, 5, or 25 staff for DecoNetwork; up to 5, 10, or 20 users for Ordant) paired with online store counts or cloud storage limits. CoreBridge lists four flat tier prices—Starter ($99/mo on a yearly toggle), Small Business ($299/mo), Plus ($499/mo), and Professional ($799/mo)—with Starter explicitly capped at 1 Standard user, 1 Production user, 100 estimates per month, and 25 orders per month."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Category",
+          "Model",
+          "Published Tiers & Formulas (USD)",
+          "Included Users / Key Caps",
+          "Notable Fees or Promos"
+        ],
+        "rows": [
+          [
+            "YoPrint",
+            "Print MIS",
+            "Base + User",
+            "Basic: $59/mo annual ($69/mo monthly) + $10/user; Pro: $149/mo + $12/user",
+            "Basic incl. 1 user; Pro incl. 5 users",
+            "Annual billing saves $120/yr on Basic regardless of team size"
+          ],
+          [
+            "shopVOX",
+            "Print MIS",
+            "Base + User",
+            "Express: $109/mo + $29/extra user; PRO: $249/mo + $49/user",
+            "Express incl. 1 user; confirm PRO seat basis with vendor",
+            "Express has no onboarding fee; PRO onboarding starts from $499"
+          ],
+          [
+            "CoreBridge",
+            "Print MIS",
+            "Flat Tier",
+            "Starter $99/mo (yearly toggle); Small Business $299/mo; Plus $499/mo; Professional $799/mo",
+            "Starter: 1 Standard + 1 Production user, 100 estimates / 25 orders/mo",
+            "Confirm user and volume caps on $299, $499, and $799 tiers"
+          ],
+          [
+            "SignTracker",
+            "Sign & Wide-Format",
+            "Flat Tier",
+            "1–2 users: $65/mo; 3–5 users: $129/mo; Unlimited users: $189/mo",
+            "250GB (1–2), 500GB (3–5), Unlimited users tier",
+            "Paid Monthly tiers; no per-seat fee above 5 users"
+          ],
+          [
+            "DecoNetwork",
+            "Screen & Embroidery",
+            "Flat Tier",
+            "Standard $239/mo; Premium $339/mo; Enterprise $439/mo",
+            "3 staff / 1 store (Std); 5 staff / 500 stores (Prem); 25 staff (Ent)",
+            "$1 first-month promo on Standard ($238 Year-1 savings)"
+          ],
+          [
+            "Ordant",
+            "Print MIS",
+            "Flat Tier",
+            "Essential $295/mo; Professional $495/mo; Professional+ $995/mo",
+            "5 users / 50GB (Ess); 10 users / 500GB (Pro); 20 users / 1TB (Pro+)",
+            "Published cap ends at 20 users; quote needed for 25+ users"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Monthly Cost Across 1, 2, 4, 5, 10, 15, and 25 Shop Users",
+      "paragraphs": [
+        "Putting every plan on a single headcount grid reveals how dramatically the price ranking shifts between a solo garage operator and a 25-person production shop. Every cell below selects the lowest qualifying published tier for that headcount. Where a vendor's verified summary does not specify user limits (CoreBridge above 2 users) or stops below 25 users (Ordant above 20 users), the table marks that cell as requiring a vendor quote rather than guessing.",
+        "For YoPrint Basic, billing annually knocks exactly $10/mo off the base fee ($59 vs $69) while keeping the extra-user rate at $10/user/mo on both billing cycles. That means annual billing always saves $120/yr across every team size shown below. By contrast, YoPrint Pro starts at $149/mo for up to 5 users and adds $12/user/mo above 5, so Pro never undercuts YoPrint Basic on price alone; moving to Pro is a feature decision rather than a seat-count discount. For example, at 10 users YoPrint Basic annual is $149/mo compared with $209/mo on Pro, a $60/mo gap that widens by $2 for every additional seat.",
+        "CoreBridge Starter ($99/mo on the yearly toggle) merits close attention for very small shops because of its monthly order cap. At the full allowance of 25 orders per month, the software fee equals $3.96 per order. Shops processing 50 to 150 orders per month with 2 staff will exceed Starter's published cap and must price out Small Business ($299/mo) or confirm upgraded allowances with CoreBridge."
+      ],
+      "table": {
+        "headers": [
+          "Users",
+          "YoPrint Basic (Annual)",
+          "YoPrint Basic (Monthly)",
+          "YoPrint Pro",
+          "shopVOX Express",
+          "SignTracker",
+          "CoreBridge*",
+          "DecoNetwork",
+          "Ordant"
+        ],
+        "rows": [
+          ["1", "$59", "$69", "$149", "$109", "$65", "$99", "$239", "$295"],
+          ["2", "$69", "$79", "$149", "$138", "$65", "$99", "$239", "$295"],
+          ["4", "$89", "$99", "$149", "$196", "$129", "Quote*", "$339", "$295"],
+          ["5", "$99", "$109", "$149", "$225", "$129", "Quote*", "$339", "$295"],
+          ["10", "$149", "$159", "$209", "$370", "$189", "Quote*", "$439", "$495"],
+          ["15", "$199", "$209", "$269", "$515", "$189", "Quote*", "$439", "$995"],
+          ["25", "$299", "$309", "$389", "$805", "$189", "Quote*", "$439", "Quote"]
+        ]
+      },
+      "bullets": [
+        "CoreBridge note (*): Starter ($99/mo, yearly toggle) includes 1 Standard + 1 Production user (2 users total) with 100 estimates and 25 orders/mo. Higher flat tiers are $299/mo (Small Business), $499/mo (Plus), and $799/mo (Professional); confirm exact seat and volume limits with CoreBridge before budgeting 4 to 25 users.",
+        "shopVOX gap vs YoPrint Basic (annual): Express costs $50/mo more at 1 user ($109 vs $59), $69/mo more at 2 users ($138 vs $69), $107/mo more at 4 users ($196 vs $89), $126/mo more at 5 users ($225 vs $99), $221/mo more at 10 users ($370 vs $149), $316/mo more at 15 users ($515 vs $199), and $506/mo more at 25 users ($805 vs $299).",
+        "Ordant jump at 15 users: Moving from Professional (10 users, $495/mo) to Professional+ (20 users, $995/mo) adds $500/mo in one step, which is why Ordant becomes more than double the monthly price of DecoNetwork Enterprise ($439/mo) for teams of 11 to 20 users.",
+        "SignTracker Unlimited at 25 users ($189/mo) saves $110/mo vs YoPrint Basic annual ($299), $120/mo vs YoPrint Basic monthly ($309), $200/mo vs YoPrint Pro ($389), $250/mo vs DecoNetwork Enterprise ($439), and $616/mo vs shopVOX Express ($805)."
+      ]
+    },
+    {
+      "heading": "Annualized 12-Month Spend and shopVOX PRO Notes",
+      "paragraphs": [
+        "Monthly invoices mask how large seat-based differences become over a full operating year. Multiplying each steady-state monthly figure by 12 highlights the true cash-flow spread for budgeting, especially once a shop grows beyond five employees. For DecoNetwork Standard, the published $1 first-month promotional offer lowers Year-1 spend from $2,868 (12 × $239) to $2,630 ($1 + 11 × $239), a first-year saving of $238 before returning to the $2,868 steady-state run rate in Year 2.",
+        "Buyers comparing CoreBridge's upper tiers on an annual budget should note that 12-month list totals equal $1,188 for Starter ($99/mo), $3,588 for Small Business ($299/mo), $5,988 for Plus ($499/mo), and $9,588 for Professional ($799/mo). Those numbers provide clear ceiling checks when requesting seat counts from CoreBridge sales.",
+        "Finally, shopVOX PRO deserves a separate line item in your RFP sheet. Its published rate is $249/mo plus $49/user, with onboarding starting from $499. Because the verified summary does not specify whether $249/mo includes the first seat or bills every seat from user one, confirm the exact billing formula directly with shopVOX before signing. Either way, even before the $499+ onboarding charge, adding 10 seats under the more conservative included-first-seat reading reaches $690/mo ($8,280/yr), and adding 10 billed seats reaches $739/mo ($8,868/yr)."
+      ],
+      "table": {
+        "headers": [
+          "Users",
+          "YoPrint Basic (Annual)",
+          "YoPrint Basic (Monthly)",
+          "YoPrint Pro",
+          "shopVOX Express",
+          "SignTracker",
+          "CoreBridge*",
+          "DecoNetwork",
+          "Ordant"
+        ],
+        "rows": [
+          ["1", "$708", "$828", "$1,788", "$1,308", "$780", "$1,188", "$2,868", "$3,540"],
+          ["2", "$828", "$948", "$1,788", "$1,656", "$780", "$1,188", "$2,868", "$3,540"],
+          ["4", "$1,068", "$1,188", "$1,788", "$2,352", "$1,548", "Quote*", "$4,068", "$3,540"],
+          ["5", "$1,188", "$1,308", "$1,788", "$2,700", "$1,548", "Quote*", "$4,068", "$3,540"],
+          ["10", "$1,788", "$1,908", "$2,508", "$4,440", "$2,268", "Quote*", "$5,268", "$5,940"],
+          ["15", "$2,388", "$2,508", "$3,228", "$6,180", "$2,268", "Quote*", "$5,268", "$11,940"],
+          ["25", "$3,588", "$3,708", "$4,668", "$9,660", "$2,268", "Quote*", "$5,268", "Quote"]
+        ]
+      }
+    },
+    {
+      "heading": "Exact Crossover Math: When Flat Tiers Beat Seat-Based Plans",
+      "paragraphs": [
+        "Crossover points tell you the exact headcount where moving from a per-seat subscription to a flat-tier package stops costing more and starts saving money. However, step-tiered software introduces an important trap: you cannot compare a seat-based plan against a lower flat tier once your headcount exceeds that flat tier's user cap. Every real crossover must check both price AND seat eligibility.",
+        "SignTracker shows the step effect most clearly. At 1 user, YoPrint Basic billed annually ($59) beats SignTracker's 1–2 user plan ($65) by $6/mo ($72/yr), whereas SignTracker beats YoPrint Basic billed monthly ($69) by $4/mo ($48/yr). At 2 users, SignTracker ($65) beats every platform in this study. At 3 to 5 users, however, SignTracker steps up to $129/mo, allowing YoPrint Basic annual ($79 to $99) and monthly ($89 to $109) to undercut SignTracker temporarily. Once a shop hits 6 users, SignTracker locks in at $189/mo Unlimited. From there, seat-based tools climb past $189 one by one: shopVOX Express already passed $189 at 4 users ($196), YoPrint Pro passes it at 9 users ($197), YoPrint Basic monthly ties it at 13 users ($189) and exceeds it at 14 ($199), and YoPrint Basic annual ties it at 14 users ($189) and exceeds it at 15 ($199).",
+        "Against DecoNetwork Enterprise ($439/mo for 25 staff), shopVOX Express stays cheaper up to 12 users ($428/mo) and crosses over at 13 users ($457/mo vs $439/mo). By 25 users, DecoNetwork Enterprise saves $366/mo ($4,392/yr) compared with shopVOX Express ($805/mo). By contrast, YoPrint Basic annual would not tie DecoNetwork Enterprise until 39 users ($439/mo), YoPrint Basic monthly at 38 users ($439/mo), and YoPrint Pro at 30 users ($449/mo vs $437/mo at 29 users). Notice also that DecoNetwork Standard ($239, 3 staff max) and Ordant Essential ($295, 5 users max) are never cheaper than shopVOX Express within their eligible seat limits; a shop buying them is paying for bundled storefronts or storage rather than raw seat savings."
+      ],
+      "table": {
+        "headers": [
+          "Seat-Based Plan",
+          "Flat-Tier Benchmark",
+          "Exact Crossover / Tie Seat",
+          "Seat-Based Cost vs Flat Tier",
+          "Valid Within Flat Tier Cap?"
+        ],
+        "rows": [
+          [
+            "YoPrint Basic (Monthly)",
+            "SignTracker 1–2 ($65)",
+            "1 user",
+            "$69 vs $65 (saves $4/mo)",
+            "Yes (up to 2 users)"
+          ],
+          [
+            "YoPrint Basic (Annual)",
+            "SignTracker 1–2 ($65)",
+            "2 users",
+            "$69 vs $65 (saves $4/mo)",
+            "Yes (up to 2 users)"
+          ],
+          [
+            "shopVOX Express",
+            "SignTracker 3–5 ($129)",
+            "2 users",
+            "$138 vs $129 (saves $9/mo)",
+            "Yes (SignTracker $65 at 2u is even lower)"
+          ],
+          [
+            "shopVOX Express",
+            "SignTracker Unlimited ($189)",
+            "4 users",
+            "$196 vs $189 (saves $7/mo)",
+            "Yes (note: 4–5u SignTracker is $129)"
+          ],
+          [
+            "YoPrint Pro",
+            "SignTracker Unlimited ($189)",
+            "9 users",
+            "$197 vs $189 (saves $8/mo)",
+            "Yes (unlimited users)"
+          ],
+          [
+            "YoPrint Basic (Monthly)",
+            "SignTracker Unlimited ($189)",
+            "13 users (tie) / 14 (beats)",
+            "$189 tie at 13; $199 vs $189 at 14",
+            "Yes (unlimited users)"
+          ],
+          [
+            "YoPrint Basic (Annual)",
+            "SignTracker Unlimited ($189)",
+            "14 users (tie) / 15 (beats)",
+            "$189 tie at 14; $199 vs $189 at 15",
+            "Yes (unlimited users)"
+          ],
+          [
+            "shopVOX Express",
+            "DecoNetwork Enterprise ($439)",
+            "13 users",
+            "$457 vs $439 (saves $18/mo)",
+            "Yes (up to 25 staff)"
+          ],
+          [
+            "YoPrint Pro",
+            "DecoNetwork Enterprise ($439)",
+            "30 users",
+            "$449 vs $439 (saves $10/mo)",
+            "No (exceeds 25-staff cap; confirm quote)"
+          ],
+          [
+            "shopVOX Express",
+            "Ordant Professional ($495)",
+            "15 users",
+            "$515 vs $495 (saves $20/mo)",
+            "No (exceeds 10-user cap; Pro+ is $995)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "One-Time Store Licenses and Quote-Model Suites: OrderMyGear and InkSoft",
+      "paragraphs": [
+        "Not every decorator software cost fits a monthly seat table. Two well-known apparel platforms appear in the InkBroadbill dataset as quote-model entries rather than recurring monthly SaaS plans: OrderMyGear and InkSoft. OrderMyGear focuses on online pop-up and company merch stores for decorators and distributors. Its published starting prices are one-time online store licenses at $499, with unlimited tiers referenced at $2,499 and $2,999, plus payment and store fees. Full quoting requires contacting sales.",
+        "InkSoft covers online stores, artwork approval, and production tools for apparel decorators. As of 2026-12-25, InkSoft's public pricing page redirects directly to OrderMyGear packages, meaning buyers must request a direct quote for bundled licensing rather than relying on standalone monthly list rates.",
+        "To evaluate whether an upfront store license beats a recurring suite like DecoNetwork ($239, $339, or $439 per month), compare the license fee against DecoNetwork's steady-state monthly charge before variable payment fees. Keep in mind this is a simplified break-even check: DecoNetwork bundles staff seats and store management into one monthly fee, whereas OrderMyGear adds separate payment and store fees that slow down real payback depending on your sales volume."
+      ],
+      "table": {
+        "headers": [
+          "OrderMyGear One-Time License",
+          "Months to Equal DecoNetwork Standard ($239/mo)",
+          "Months to Equal DecoNetwork Premium ($339/mo)",
+          "Months to Equal DecoNetwork Enterprise ($439/mo)",
+          "Critical Caveat"
+        ],
+        "rows": [
+          [
+            "$499 starting license",
+            "2.09 months",
+            "1.47 months",
+            "1.14 months",
+            "Excludes payment and store fees; single store starting point"
+          ],
+          [
+            "$2,499 unlimited license",
+            "10.46 months",
+            "7.37 months",
+            "5.69 months",
+            "Excludes payment and store fees; contact sales for full terms"
+          ],
+          [
+            "$2,999 unlimited license",
+            "12.55 months",
+            "8.85 months",
+            "6.83 months",
+            "Excludes payment and store fees; verify bundled InkSoft scope"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Budgeting Recommendations and Pre-Purchase Vendor Checklist",
+      "paragraphs": [
+        "No single pricing model wins for every print business. Match your shortlist to both your next 18 months of hiring and the revenue channels you sell through, then verify hidden contract clauses before migrating customer records or artwork libraries."
+      ],
+      "bullets": [
+        "Solo startups (1 user): YoPrint Basic billed annually ($59/mo, $708/yr) gives the lowest published entry price. If you want month-to-month flexibility for a sign shop, SignTracker 1–2 users ($65/mo) undercuts YoPrint Basic monthly ($69/mo) by $4/mo.",
+        "Two-person sign and wrap teams (2 users): SignTracker ($65/mo, $780/yr) is the cheapest published plan and bundles 250GB of storage. YoPrint Basic annual follows closely at $69/mo ($828/yr).",
+        "Three- to five-person shops (3–5 users): YoPrint Basic annual ($79–$99/mo) delivers the lowest published seat cost, while SignTracker ($129/mo, 500GB) remains cheaper than shopVOX Express ($167–$225/mo) across this entire band. Only consider DecoNetwork Standard ($239, 3 staff) or Premium ($339, 5 staff, 500 stores) if online stores pay back the $140–$240/mo premium over lean MIS pricing.",
+        "Ten- to fifteen-person plants (10–15 users): At 10 users, YoPrint Basic annual ($149/mo) beats SignTracker Unlimited ($189/mo) by $40/mo. By 15 users, SignTracker Unlimited ($189/mo) beats every competitor—saving $10/mo vs YoPrint Basic annual, $80/mo vs YoPrint Pro, $250/mo vs DecoNetwork Enterprise, $326/mo vs shopVOX Express, and $806/mo vs Ordant Professional+.",
+        "Twenty-five-seat multi-store groups (25 users): Flat-tier plans dominate. SignTracker Unlimited ($189/mo, $2,268/yr) and DecoNetwork Enterprise ($439/mo, $5,268/yr) both undercut shopVOX Express ($805/mo, $9,660/yr) by $7,392/yr and $4,392/yr respectively.",
+        "Questions to confirm in writing before signing: (1) How are production floor, installer, or read-only seats billed? (2) Are onboarding, training, or data-migration fees charged separately (such as shopVOX PRO onboarding from $499)? (3) What happens when monthly estimate or order caps are exceeded (such as CoreBridge Starter's 100 estimates / 25 orders)? (4) Are storage limits (50GB–1TB) billed for overages? (5) What payment and store fees apply on OrderMyGear and InkSoft quotes? (6) Can you drop back down a flat tier during seasonal slowdowns?"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At how many users does SignTracker Unlimited ($189/mo) become cheaper than YoPrint and shopVOX?",
+      "a": "SignTracker Unlimited ($189/mo) beats shopVOX Express starting at 4 users ($196 vs $189), though SignTracker's 3–5 user tier ($129/mo) is actually lower at that headcount. Against YoPrint Pro ($149 incl. 5 users + $12/user), SignTracker Unlimited wins starting at 9 users ($197 vs $189). Against YoPrint Basic monthly ($69 + $10/extra user), SignTracker ties at 13 users ($189) and wins at 14 users ($199 vs $189). Against YoPrint Basic annual ($59 + $10/extra user), it ties at 14 users ($189) and wins at 15 users ($199 vs $189)."
+    },
+    {
+      "q": "Does switching YoPrint Basic from monthly to annual save more money as I add users?",
+      "a": "No—the dollar savings remain exactly $120/yr regardless of headcount. Both annual and monthly billing charge $10 per additional user per month; only the base fee differs ($59/mo billed annually vs $69/mo billed monthly, a $10/mo gap)."
+    },
+    {
+      "q": "When does DecoNetwork Enterprise ($439/mo) beat seat-based print shop MIS pricing?",
+      "a": "DecoNetwork Enterprise includes up to 25 staff and costs $439/mo ($5,268/yr). It undercuts shopVOX Express ($109 + $29/extra user) starting at 13 users ($457 vs $439), saving $366/mo ($4,392/yr) at 25 users. Within its 25-staff cap, DecoNetwork Enterprise remains more expensive than YoPrint Basic annual ($299/mo at 25 users), YoPrint Basic monthly ($309/mo at 25 users), and YoPrint Pro ($389/mo at 25 users), so apparel decorators pick DecoNetwork primarily when its online store features justify the price difference."
+    },
+    {
+      "q": "Why does CoreBridge Starter ($99/mo) look cheap for 2 users but still require careful quoting?",
+      "a": "CoreBridge Starter ($99/mo on a yearly toggle) includes 1 Standard user and 1 Production user, plus caps of 100 estimates and 25 orders per month. At the 25-order ceiling, that equals $3.96 per order in software cost alone. Shops processing more than 25 orders per month or needing more than 2 users must budget for CoreBridge's higher flat tiers—Small Business ($299/mo), Plus ($499/mo), or Professional ($799/mo)—and confirm exact seat and volume allowances directly with CoreBridge."
+    },
+    {
+      "q": "How does InkSoft pricing work in 2026 compared with OrderMyGear?",
+      "a": "InkSoft's public pricing page redirects directly to OrderMyGear packages. OrderMyGear lists one-time online store licenses starting at $499 (with $2,499 and $2,999 unlimited tiers), plus payment and store fees. Because recurring fees depend on transaction volume and bundled features, InkSoft and OrderMyGear are tracked as quote-model entries rather than monthly SaaS subscriptions—request a written quote covering store fees, payment processing, and production modules before comparing against DecoNetwork."
+    },
+    {
+      "q": "Can I budget Ordant for a 25-user commercial print plant using published rates?",
+      "a": "No. Ordant's published flat tiers cover up to 5 users ($295/mo, 50GB), 10 users ($495/mo, 500GB), and 20 users ($995/mo, 1TB). A 25-user operation exceeds the published Professional+ user cap and requires a custom quote from Ordant."
+    }
+  ],
+  "sources": [
+    {
+      "label": "YoPrint Official Pricing",
+      "url": "https://www.yoprint.com/pricing"
+    },
+    {
+      "label": "shopVOX Official Pricing",
+      "url": "https://shopvox.com/pricing/"
+    },
+    {
+      "label": "CoreBridge Official Pricing",
+      "url": "https://www.corebridge.net/pricing"
+    },
+    {
+      "label": "SignTracker Pricing Plans",
+      "url": "https://www.sign-tracker.com/pricing-plans/"
+    },
+    {
+      "label": "DecoNetwork Official Pricing",
+      "url": "https://www.deconetwork.com/pricing/"
+    },
+    {
+      "label": "Ordant Official Pricing",
+      "url": "https://ordant.com/pricing/"
+    },
+    {
+      "label": "OrderMyGear & InkSoft Official Pricing",
+      "url": "https://www.ordermygear.com/pricing/"
+    }
+  ]
+}

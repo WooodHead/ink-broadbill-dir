@@ -1,0 +1,77 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ink-broadbill-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS"
+  },
+  "env": {
+    "dev": {
+      "name": "ink-broadbill-dir-dev",
+      "routes": [
+        {
+          "pattern": "inkbroadbill-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "d4c6ed1e24ae5b409e9c7ccdb98966fe"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "ink-broadbill-dir-db-dev",
+          "database_id": "83af71d9-c736-451e-867e-927aae39ef00"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "ink-broadbill-dir",
+      "routes": [
+        {
+          "pattern": "inkbroadbill.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": [
+          "1 22 * * *"
+        ]
+      },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "d4c6ed1e24ae5b409e9c7ccdb98966fe"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "ink-broadbill-dir-db",
+          "database_id": "b6f1ac60-6bea-4245-a34a-20acdeaecd89"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}
