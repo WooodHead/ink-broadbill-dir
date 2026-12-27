@@ -47,6 +47,10 @@
         {
           "pattern": "inkbroadbill.windseed.app/*",
           "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "inkbroadbill-dev.windseed.app/*",
+          "zone_name": "windseed.app"
         }
       ],
       "triggers": {
